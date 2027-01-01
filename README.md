@@ -9,7 +9,7 @@
 - **Practice Quiz Bank (`#quiz`):** **500 unique workbook-only MCQs** (`50 / 100 / 100 / 100 / 100 / 50` exact exam weightage, `0` duplicates, balanced A–D key, `87` worked calculations). Tooltips stay hidden during attempts; instant Right/Wrong feedback + full explanation + distractor logic + page reference; keyboard `A–D` / `←` / `→`; filter by chapter, type, unanswered, wrong/weak, or bookmarked.
 - **Timed 100-Q Full Mock Test (`#mock`):** Real NISM exam pattern (2-hour countdown, 60% pass target, no negative marking, 100-button question palette, flag-for-review, chapter breakdown, full 100-Q answer review).
 - **Progress & Weak-Area Dashboard (`#progress`):** Everything saves locally in browser `localStorage` (zero login, zero backend).
-- **Themes & Layout:** Light mode default + Dark mode toggle, collapsible desktop sidebar, responsive tablet/mobile drawer (`×` button & `Esc`).
+- **Themes & Layout:** Light mode default + Dark mode toggle, **Full-width default** chapter layout with **`Full`/`A4` width toggle**, **Zoom In/Out controls (`80%–170%`, `10%` steps, `Alt + +/-/0`)** with crisp vector reflow and pixel-accurate tooltips, collapsible desktop sidebar, and responsive tablet/mobile drawer (`×` button & `Esc`).
 
 ## Running Offline
 Double-click `index.html` in any modern browser — no Python, Node, or internet needed.

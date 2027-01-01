@@ -27,6 +27,32 @@
   };
 
   let activeCatFilter = "All";
+  let pageZoom = 100;
+  let pageWidthMode = "full"; // "full" | "a4"
+  const SHEET_ROUTES = new Set(["ch1", "ch2", "ch3", "ch4", "ch5", "ch6", "reference"]);
+
+  function applyZoom(pct) {
+    pageZoom = Math.max(80, Math.min(170, Math.round(pct / 10) * 10));
+    document.documentElement.style.setProperty("--pdf-zoom", (pageZoom / 100).toFixed(2));
+    const lbl = document.getElementById("zoomResetBtn");
+    if (lbl) lbl.textContent = pageZoom + "%";
+    const outB = document.getElementById("zoomOutBtn");
+    const inB = document.getElementById("zoomInBtn");
+    if (outB) outB.disabled = pageZoom <= 80;
+    if (inB) inB.disabled = pageZoom >= 170;
+    try { localStorage.setItem("nism_page_zoom", String(pageZoom)); } catch {}
+  }
+
+  function applyWidthMode(mode) {
+    pageWidthMode = mode === "a4" ? "a4" : "full";
+    document.body.classList.toggle("sheet-a4", pageWidthMode === "a4");
+    const btn = document.getElementById("widthToggleBtn");
+    if (btn) {
+      btn.textContent = pageWidthMode === "a4" ? "A4" : "Full";
+      btn.title = pageWidthMode === "a4" ? "Switch to Full screen width" : "Switch to compact A4 width";
+    }
+    try { localStorage.setItem("nism_page_width", pageWidthMode); } catch {}
+  }
 
   function applyTheme(dark) {
     document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
@@ -205,6 +231,7 @@
 
     document.getElementById("sidebar").classList.remove("open");
     document.getElementById("sidebarBackdrop").classList.remove("show");
+    document.body.classList.toggle("is-sheet-view", SHEET_ROUTES.has(route));
 
     if (route === "home") renderHome();
     else if (window.NISM_CHAPTERS && window.NISM_CHAPTERS[route]) {
@@ -286,6 +313,28 @@
   function boot() {
     applyTheme(localStorage.getItem("nism_theme") === "dark");
     applySidebarCollapsed(localStorage.getItem("nism_sb_collapsed") === "1");
+    let savedZoom = 100;
+    let savedWidth = "full";
+    try {
+      const z = parseInt(localStorage.getItem("nism_page_zoom") || "100", 10);
+      if (!Number.isNaN(z)) savedZoom = z;
+      savedWidth = localStorage.getItem("nism_page_width") || "full";
+    } catch {}
+    applyZoom(savedZoom);
+    applyWidthMode(savedWidth);
+
+    document.getElementById("zoomOutBtn").addEventListener("click", () => applyZoom(pageZoom - 10));
+    document.getElementById("zoomInBtn").addEventListener("click", () => applyZoom(pageZoom + 10));
+    document.getElementById("zoomResetBtn").addEventListener("click", () => applyZoom(100));
+    document.getElementById("widthToggleBtn").addEventListener("click", () => {
+      applyWidthMode(pageWidthMode === "full" ? "a4" : "full");
+    });
+    document.addEventListener("keydown", (e) => {
+      if (!e.altKey || !document.body.classList.contains("is-sheet-view")) return;
+      if (e.key === "=" || e.key === "+") { e.preventDefault(); applyZoom(pageZoom + 10); }
+      else if (e.key === "-" || e.key === "_") { e.preventDefault(); applyZoom(pageZoom - 10); }
+      else if (e.key === "0") { e.preventDefault(); applyZoom(100); }
+    });
     window.NISMTooltip.init();
     updateTooltipButton();
 
