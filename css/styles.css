@@ -28,6 +28,7 @@
   --ch4: #b45309; --ch4-bg: #fef5e9;
   --ch5: #15803d; --ch5-bg: #edf8f0;
   --ch6: #9f1239; --ch6-bg: #fdf0f3;
+  --pdf-zoom: 1;
   --slate: #334155; --slate-bg: #f1f5f9;
 
   --accent: #1e3a5f;
@@ -927,11 +928,11 @@ body.tooltips-off .nism-term { border-bottom: none; cursor: text; }
 .ref-search-bar input {
   flex: 1; padding: 7px 11px; border-radius: 6px;
   border: 1px solid #CBD5E1; background: #F8FAFC; color: #0F172A;
-  font-size: 11.8px; outline: none;
+  font-size: calc(11.8px * var(--pdf-zoom, 1)); outline: none;
 }
 .ref-search-bar input:focus { border-color: #334155; background: #FFFFFF; }
 .ref-subbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
-.ref-link-btn { background: none; border: none; color: #64748B; font-size: 10.6px; text-decoration: underline; padding: 0; }
+.ref-link-btn { background: none; border: none; color: #64748B; font-size: calc(10.6px * var(--pdf-zoom, 1)); text-decoration: underline; padding: 0; }
 .ref-link-btn:hover { color: #0F172A; }
 
 .fc-prog { height: 6px; background: #E2E8F0; border-radius: 99px; overflow: hidden; margin-bottom: 10px; }
@@ -951,25 +952,25 @@ body.tooltips-off .nism-term { border-bottom: none; cursor: text; }
 .fc-back { display: none; background: #F8FAFC; border-color: #0F766E; }
 .fc-card.flipped .fc-front { display: none; }
 .fc-card.flipped .fc-back { display: flex; }
-.fc-meta { display: flex; justify-content: space-between; gap: 8px; font-size: 10.5px; font-weight: 700; color: #64748B; }
-.fc-term { font-size: 32px; font-weight: 800; color: #1E293B; text-align: center; letter-spacing: -0.02em; padding: 18px 0; }
-.fc-meaning { font-size: 14.2px; line-height: 1.58; color: #1E293B; padding: 14px 0; max-height: 150px; overflow-y: auto; }
-.fc-hint { font-size: 10.5px; color: #64748B; text-align: center; }
+.fc-meta { display: flex; justify-content: space-between; gap: 8px; font-size: calc(10.5px * var(--pdf-zoom, 1)); font-weight: 700; color: #64748B; }
+.fc-term { font-size: calc(32px * var(--pdf-zoom, 1)); font-weight: 800; color: #1E293B; text-align: center; letter-spacing: -0.02em; padding: 18px 0; }
+.fc-meaning { font-size: calc(14.2px * var(--pdf-zoom, 1)); line-height: 1.58; color: #1E293B; padding: 14px 0; max-height: calc(150px * var(--pdf-zoom, 1)); overflow-y: auto; }
+.fc-hint { font-size: calc(10.5px * var(--pdf-zoom, 1)); color: #64748B; text-align: center; }
 .fc-controls { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .pdf-tb-btn.fc-known-on { background: #F0FDF4; border-color: #16A34A; color: #166534; }
 
 .ref-checklist { display: flex; flex-direction: column; gap: 5px; }
 .ref-chk-item {
-  display: grid; grid-template-columns: 18px 24px 44px 1fr; gap: 8px; align-items: start;
+  display: grid; grid-template-columns: 18px minmax(24px, auto) minmax(44px, auto) 1fr; gap: 8px; align-items: start;
   padding: 6.5px 9px; border: 1px solid #CBD5E1; border-radius: 5px;
-  background: #FFFFFF; font-size: 10.45px; line-height: 1.38; color: #1E293B; cursor: pointer;
+  background: #FFFFFF; font-size: calc(10.45px * var(--pdf-zoom, 1)); line-height: 1.4; color: #1E293B; cursor: pointer;
 }
 .ref-chk-item:hover { background: #F8FAFC; }
 .ref-chk-item.done { background: #F0FDF4; border-color: #86EFAC; opacity: 0.85; }
 .ref-chk-item.done .ref-chk-txt { text-decoration: line-through; color: #475569; }
 .ref-chk-item input { margin: 2px 0 0; cursor: pointer; accent-color: #15803D; }
 .ref-chk-num { font-weight: 800; color: #334155; }
-.ref-chk-ch { font-size: 9.6px; font-weight: 700; color: #475569; background: #F1F5F9; padding: 1px 5px; border-radius: 4px; text-align: center; }
+.ref-chk-ch { font-size: calc(9.6px * var(--pdf-zoom, 1)); font-weight: 700; color: #475569; background: #F1F5F9; padding: 1px 5px; border-radius: 4px; text-align: center; }
 
 /* ---------- Brick 10: Quiz Engine, Timed 100-Q Mock & Progress Dashboard ---------- */
 .quiz-wrap { max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
@@ -1466,7 +1467,7 @@ body.tooltips-on .pdf-sheet .nism-term.is-active {
   .pdf-banner { flex-direction: column; }
   .pdf-banner-stripe { width: 100%; height: 5px; }
   .pdf-banner-side { width: 100%; padding: 9px 14px; }
-  .pdf-banner-main h1 { font-size: 17px; }
+  .pdf-banner-main h1 { font-size: calc(17px * var(--pdf-zoom, 1)); }
   .pdf-hdr { flex-direction: column; gap: 2px; }
   .pdf-hdr span { white-space: normal; }
   .pdf-tbl { min-width: 580px; }

@@ -331,9 +331,14 @@
     });
     document.addEventListener("keydown", (e) => {
       if (!e.altKey || !document.body.classList.contains("is-sheet-view")) return;
-      if (e.key === "=" || e.key === "+") { e.preventDefault(); applyZoom(pageZoom + 10); }
-      else if (e.key === "-" || e.key === "_") { e.preventDefault(); applyZoom(pageZoom - 10); }
-      else if (e.key === "0") { e.preventDefault(); applyZoom(100); }
+      const code = e.code || "";
+      if (code === "Equal" || code === "NumpadAdd" || e.key === "=" || e.key === "+") {
+        e.preventDefault(); applyZoom(pageZoom + 10);
+      } else if (code === "Minus" || code === "NumpadSubtract" || e.key === "-" || e.key === "_") {
+        e.preventDefault(); applyZoom(pageZoom - 10);
+      } else if (code === "Digit0" || code === "Numpad0" || e.key === "0") {
+        e.preventDefault(); applyZoom(100);
+      }
     });
     window.NISMTooltip.init();
     updateTooltipButton();
