@@ -1,0 +1,2689 @@
+[
+  {
+    "id": "scra",
+    "term": "SCRA",
+    "full_form": "Securities Contracts (Regulation) Act, 1956",
+    "meaning": "This is India's main stock-market law. It officially defines what counts as a 'security' (shares, bonds, mutual fund units, derivatives, etc.) under Section 2(h), sets rules for how stock exchanges must operate, and lets the Central Government appoint up to 3 nominees on a stock exchange's board. Think of it as the rulebook that keeps market contracts legal and enforceable.",
+    "category": "Regulator & Act",
+    "aliases": [
+      "SCRA 1956",
+      "Sec. 2(h)"
+    ],
+    "page": "pp. 15–16, 24"
+  },
+  {
+    "id": "scrr",
+    "term": "SCRR",
+    "full_form": "Securities Contracts (Regulation) Rules, 1957",
+    "meaning": "These are the detailed day-to-day rules written under the SCRA law. They cover practical requirements such as how a company qualifies to be listed on an exchange and the rule that at least 25% of a listed company's shares must be held by the public (Minimum Public Shareholding).",
+    "category": "Regulator & Act",
+    "aliases": [
+      "SCRR 1957"
+    ],
+    "page": "pp. 88, 118"
+  },
+  {
+    "id": "sebi",
+    "term": "SEBI",
+    "full_form": "Securities and Exchange Board of India",
+    "meaning": "India's primary stock-market regulator and watchdog, created under the SEBI Act, 1992. It supervises stock exchanges, companies raising public money, brokers, mutual funds, corporate bonds and other intermediaries to protect investors and keep markets fair. It can inspect records, search and seize evidence, and penalise insiders or fraudsters.",
+    "category": "Regulator & Act",
+    "aliases": [
+      "SEBI Act"
+    ],
+    "page": "pp. 24–25"
+  },
+  {
+    "id": "rbi",
+    "term": "RBI",
+    "full_form": "Reserve Bank of India",
+    "meaning": "India's central bank. While SEBI watches shares and mutual funds, RBI manages the country's banking system, interest-rate (monetary) policy, foreign currency markets, short-term money markets, and Government Securities (G-secs).",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "p. 25"
+  },
+  {
+    "id": "mca",
+    "term": "MCA",
+    "full_form": "Ministry of Corporate Affairs",
+    "meaning": "The Union Government ministry that oversees how Indian companies are registered, run and closed under the Companies Act, 2013. Every company files its incorporation papers, annual reports and private-placement records under MCA's system.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "p. 25"
+  },
+  {
+    "id": "mof",
+    "term": "MoF",
+    "full_form": "Ministry of Finance",
+    "meaning": "The Indian Government's top finance ministry that sets national financial policy. It supervises financial markets through two key departments: DFS (banks, insurance, pensions) and DEA (capital markets like stocks and bonds).",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "p. 25"
+  },
+  {
+    "id": "dfs",
+    "term": "DFS",
+    "full_form": "Department of Financial Services",
+    "meaning": "A department inside the Ministry of Finance that looks after policy for banking, insurance and pension sectors — overseeing the areas regulated by RBI, IRDAI and PFRDA.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "p. 26"
+  },
+  {
+    "id": "dea",
+    "term": "DEA",
+    "full_form": "Department of Economic Affairs",
+    "meaning": "A department inside the Ministry of Finance that looks after capital-market policy (stocks, bonds, SEBI) and broader national economic matters.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "p. 26"
+  },
+  {
+    "id": "irdai",
+    "term": "IRDAI",
+    "full_form": "Insurance Regulatory and Development Authority of India",
+    "meaning": "The government watchdog specifically for India's insurance industry, created under the IRDA Act, 1999. Just as SEBI regulates stock markets, IRDAI regulates life, health and general insurance companies to protect policyholders.",
+    "category": "Regulator & Act",
+    "aliases": [
+      "IRDA"
+    ],
+    "page": "p. 26"
+  },
+  {
+    "id": "pfrda",
+    "term": "PFRDA",
+    "full_form": "Pension Fund Regulatory and Development Authority",
+    "meaning": "The government regulator for retirement and pension funds in India (including the National Pension System, NPS), created under the PFRDA Act, 2013.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "p. 26"
+  },
+  {
+    "id": "ibbi",
+    "term": "IBBI",
+    "full_form": "Insolvency and Bankruptcy Board of India",
+    "meaning": "A regulator set up in 2016 to oversee what happens when a company or individual runs out of money and cannot repay debts. It supervises insolvency professionals and ensures struggling businesses are either rescued or wound up fairly.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "p. 26"
+  },
+  {
+    "id": "ibc",
+    "term": "IBC",
+    "full_form": "Insolvency and Bankruptcy Code, 2016",
+    "meaning": "India's unified law for handling bankruptcy and loan defaults in an orderly, time-bound process, overseen by IBBI. Before IBC, lenders had to chase multiple separate laws to recover unpaid dues.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "p. 26"
+  },
+  {
+    "id": "ifsca",
+    "term": "IFSCA",
+    "full_form": "International Financial Services Centres Authority",
+    "meaning": "A single combined regulator (established in 2020 under the IFSCA Act, 2019) built specifically for India's international financial zone — GIFT City in Gandhinagar. Instead of dealing separately with SEBI, RBI, IRDAI and PFRDA, global firms inside GIFT City deal with IFSCA.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "pp. 26–27, 119"
+  },
+  {
+    "id": "ifsc",
+    "term": "IFSC",
+    "full_form": "International Financial Services Centre",
+    "meaning": "A special financial hub inside India (GIFT City, Gandhinagar) designed to attract global investors. Trades here are settled in US dollars on exchanges like NSE IX, IndiaINX and IIBX, and carry special exemptions from STT, CTT, Capital Gains Tax and Income Tax.",
+    "category": "Regulator & Act",
+    "aliases": [
+      "GIFT City"
+    ],
+    "page": "p. 119"
+  },
+  {
+    "id": "fema",
+    "term": "FEMA",
+    "full_form": "Foreign Exchange Management Act",
+    "meaning": "India's law controlling how foreign currencies (like US dollars) flow into and out of the country. Any cross-border market product — such as Depository Receipts (ADRs/GDRs) or Foreign Currency Convertible Bonds (FCCBs) — must follow FEMA rules alongside SEBI rules.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "pp. 57, 77"
+  },
+  {
+    "id": "cbdt",
+    "term": "CBDT",
+    "full_form": "Central Board of Direct Taxes",
+    "meaning": "The government board that makes income-tax rules in India. Its notified tax-free bond issuers enjoy special relaxations in public debt issues — they can use a Shelf Prospectus and are exempt from the usual 75% minimum subscription requirement.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "pp. 103–104"
+  },
+  {
+    "id": "uidai",
+    "term": "UIDAI",
+    "full_form": "Unique Identification Authority of India",
+    "meaning": "The government agency that issues and manages Aadhaar numbers. It approves KYC User Agencies (like CAMS and KFinTech) to verify an investor's Aadhaar via OTP for instant, paperless eKYC.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "pp. 23, 182"
+  },
+  {
+    "id": "cert_in",
+    "term": "CERT-In",
+    "full_form": "Indian Computer Emergency Response Team",
+    "meaning": "India's national cybersecurity agency. Under SEBI's cyber-safety rules (CSCRF), stock market organisations cannot hire just any IT auditor — their Information Security (IS) auditing organization must be officially approved (empanelled) by CERT-In.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "p. 31"
+  },
+  {
+    "id": "icdr",
+    "term": "ICDR",
+    "full_form": "Issue of Capital and Disclosure Requirements",
+    "meaning": "SEBI's master rulebook (2018) for companies raising money by issuing shares. Whether a company plans an IPO, FPO, Rights Issue, Preferential Issue or QIP, ICDR sets who is eligible, how long promoters' shares stay locked, and what disclosures must be published.",
+    "category": "Regulator & Act",
+    "aliases": [
+      "SEBI ICDR"
+    ],
+    "page": "pp. 24, 85, 222"
+  },
+  {
+    "id": "ncs",
+    "term": "NCS",
+    "full_form": "Issue and Listing of Non-Convertible Securities",
+    "meaning": "SEBI's unified 2021 rulebook (notified August 9, 2021) for companies issuing regular corporate bonds and non-convertible preference shares. It combined two older rulebooks (ILDS 2008 and NCRPS 2013) into one cleaner regulation.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "pp. 25 fn. 9, 102"
+  },
+  {
+    "id": "ilds",
+    "term": "ILDS",
+    "full_form": "Issue and Listing of Debt Securities",
+    "meaning": "SEBI's older 2008 rulebook covering corporate bonds and debentures. In August 2021 it was merged with NCRPS 2013 into the newer SEBI (NCS) Regulations, 2021.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "p. 25 fn. 9"
+  },
+  {
+    "id": "ncrps",
+    "term": "NCRPS",
+    "full_form": "Non-Convertible Redeemable Preference Shares",
+    "meaning": "A type of preference share that pays a fixed dividend and gets paid back at maturity, but cannot be converted into normal equity shares. Its older 2013 rules were merged into SEBI (NCS) Regulations, 2021.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "p. 25 fn. 9"
+  },
+  {
+    "id": "mii",
+    "term": "MII",
+    "full_form": "Market Infrastructure Institution",
+    "meaning": "The essential backbone institutions that keep India's stock markets running safely. Normally the 3 core MIIs are Stock Exchanges, Depositories and Clearing Corporations; under SEBI's CSCRF cyber rules, KRAs and QRTAs are also counted, making 5 MIIs.",
+    "category": "Regulator & Act",
+    "aliases": [
+      "MIIs"
+    ],
+    "page": "pp. 28–29, 119"
+  },
+  {
+    "id": "pid",
+    "term": "PID",
+    "full_form": "Public Interest Director",
+    "meaning": "An independent director on a stock exchange or depository board who represents ordinary investors and the public — not the exchange's business profits. Following the Gandhi Committee (March 2018), PIDs chair all key regulatory and oversight committees.",
+    "category": "Regulator & Act",
+    "aliases": [
+      "PIDs"
+    ],
+    "page": "pp. 119–120"
+  },
+  {
+    "id": "grc",
+    "term": "GRC",
+    "full_form": "Grievance Redressal Committee",
+    "meaning": "A committee inside a stock exchange, chaired by Public Interest Directors (PIDs), that looks into and helps resolve complaints between investors and brokers.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "p. 120"
+  },
+  {
+    "id": "nrc",
+    "term": "NRC",
+    "full_form": "Nomination and Remuneration Committee",
+    "meaning": "A statutory committee inside an MII, chaired by PIDs, that decides how top leaders and key officials are selected and paid so conflicts of interest are avoided.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "p. 120"
+  },
+  {
+    "id": "cscrf",
+    "term": "CSCRF",
+    "full_form": "Cyber Security and Cyber Resilience Framework",
+    "meaning": "SEBI's August 2024 cybersecurity rulebook designed to protect stock-market computer systems from hacks and outages. It covers 5 MIIs and regulated entities around 5 goals: Anticipate attacks, Withstand them, Contain damage, Recover quickly, and Evolve defences.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "pp. 28–31"
+  },
+  {
+    "id": "ccmp",
+    "term": "CCMP",
+    "full_form": "Cyber Crisis Management Plan",
+    "meaning": "A written emergency playbook that market organisations must keep ready under CSCRF — detailing exact steps, contacts and backups to follow the moment a major cyber attack hits.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "p. 31"
+  },
+  {
+    "id": "rca",
+    "term": "RCA",
+    "full_form": "Root Cause Analysis",
+    "meaning": "A structured post-incident investigation required after a cyber incident or glitch under CSCRF. The goal is to find out exactly WHY the problem happened so the same weakness can be permanently fixed.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "p. 31"
+  },
+  {
+    "id": "2fa",
+    "term": "2FA",
+    "full_form": "Two-Factor Authentication",
+    "meaning": "A double-lock login safeguard required under CSCRF where a user must prove identity in two separate ways (for example, a password plus a one-time OTP). Even if a hacker steals your password, they still cannot get in.",
+    "category": "Regulator & Act",
+    "aliases": [],
+    "page": "p. 30"
+  },
+  {
+    "id": "bse",
+    "term": "BSE",
+    "full_form": "Bombay Stock Exchange",
+    "meaning": "One of India's three national stock exchanges — and its oldest, originating under a banyan tree in Fort, Mumbai. It runs the BOLT electronic trading system and is home to the Sensex (a 30-stock benchmark index).",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "pp. 115, 124, 149"
+  },
+  {
+    "id": "nse",
+    "term": "NSE",
+    "full_form": "National Stock Exchange",
+    "meaning": "One of India's three national stock exchanges and the largest by trading activity in India. It pioneered nationwide screen-based trading via its NEAT system and is home to the Nifty 50 index.",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "pp. 115, 124, 149"
+  },
+  {
+    "id": "msei",
+    "term": "MSEI",
+    "full_form": "Metropolitan Stock Exchange of India",
+    "meaning": "India's third national stock exchange alongside BSE and NSE. It runs the TWS (Trader WorkStation) trading platform and publishes the SX40 index (40 free-float stocks).",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "pp. 115, 124, 149"
+  },
+  {
+    "id": "nse_ix",
+    "term": "NSE IX",
+    "full_form": "NSE International Exchange",
+    "meaning": "NSE's international branch inside GIFT City (IFSC), where global investors trade in US dollars with special tax exemptions. In July 2023, SGX Nifty futures shifted here to trade as GIFT/NSE IX contracts.",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "p. 119"
+  },
+  {
+    "id": "indiainx",
+    "term": "IndiaINX",
+    "full_form": "India International Exchange",
+    "meaning": "BSE's international exchange operating inside GIFT City (IFSC), allowing USD-denominated trading in equities, bonds and derivatives for global participants.",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "p. 119"
+  },
+  {
+    "id": "iibx",
+    "term": "IIBX",
+    "full_form": "Indian International Bullion Exchange",
+    "meaning": "An international bullion (gold and silver) exchange set up inside GIFT City (IFSC). Note: Box 4.1 of the workbook prints a typo 'IBE' when referring to it.",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "p. 119"
+  },
+  {
+    "id": "sse",
+    "term": "SSE",
+    "full_form": "Social Stock Exchange",
+    "meaning": "A special segment on Indian stock exchanges built for charities and Non-Profit Organisations (NPOs) instead of for-profit businesses. NPOs register here to raise donations/funds transparently using Zero Coupon Zero Principal (ZCZP) instruments.",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "pp. 16 fn. 4, 37"
+  },
+  {
+    "id": "npo",
+    "term": "NPO",
+    "full_form": "Non-Profit Organisation",
+    "meaning": "An organisation focused on a social cause (education, health, environment, etc.) rather than making profits for owners. Eligible NPOs can register on a Social Stock Exchange (SSE) to raise funds via ZCZPs.",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "NPOs"
+    ],
+    "page": "pp. 16 fn. 4, 37"
+  },
+  {
+    "id": "cc",
+    "term": "CC",
+    "full_form": "Clearing Corporation",
+    "meaning": "The safety-net institution sitting between buyers and sellers on every exchange trade (such as NSE Clearing, ICCL and MCCIL). It legally steps into the middle as buyer to every seller and seller to every buyer, guaranteeing you still get your shares or cash even if the other trader defaults.",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "CCP",
+      "Clearing Corp"
+    ],
+    "page": "pp. 116–117, 218"
+  },
+  {
+    "id": "ccil",
+    "term": "CCIL",
+    "full_form": "Clearing Corporation of India Limited",
+    "meaning": "A specialised settlement body established in 2001 for government bonds, money-market and forex trades. It guarantees settlement so banks can trade huge G-sec sums safely, and it operates RBI's NDS-OM bond trading screen.",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "pp. 48, 114, 157"
+  },
+  {
+    "id": "nsdl",
+    "term": "NSDL",
+    "full_form": "National Securities Depository Limited",
+    "meaning": "One of India's two SEBI-registered electronic depositories. Think of it as a high-security digital bank vault — except instead of keeping cash, it stores your shares, bonds and ETFs electronically in demat accounts (replacing risky paper certificates since the mid-1990s).",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "p. 117"
+  },
+  {
+    "id": "cdsl",
+    "term": "CDSL",
+    "full_form": "Central Depository Services (India) Limited",
+    "meaning": "India's second SEBI-registered electronic depository alongside NSDL. Every investor's demat account is held inside either NSDL or CDSL through a broker/bank called a Depository Participant (DP).",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "p. 117"
+  },
+  {
+    "id": "dp",
+    "term": "DP",
+    "full_form": "Depository Participant",
+    "meaning": "The SEBI-registered agent (usually your stock broker or bank) that connects you to NSDL or CDSL. Just as you visit a bank branch rather than the RBI directly, you open and operate your demat account through a DP.",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "DPs"
+    ],
+    "page": "pp. 22, 219"
+  },
+  {
+    "id": "rta",
+    "term": "RTA",
+    "full_form": "Registrar and Transfer Agent",
+    "meaning": "The behind-the-scenes record-keeper shared by both primary and secondary markets. During an IPO it processes applications and allotments; for mutual funds (like CAMS or KFinTech) it tracks investor folios, sends statements and updates address or bank changes.",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "RTAs",
+      "R&T Agent"
+    ],
+    "page": "pp. 18, 80, 170"
+  },
+  {
+    "id": "qrta",
+    "term": "QRTA",
+    "full_form": "Qualified Registrar and Transfer Agent",
+    "meaning": "A large, high-volume Registrar and Transfer Agent specially categorised by SEBI because it handles massive investor data. QRTAs are included among the 5 MIIs under CSCRF cyber rules and sit on the Innovation Sandbox Steering Committee.",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "QRTAs"
+    ],
+    "page": "pp. 29, 32"
+  },
+  {
+    "id": "kra",
+    "term": "KRA",
+    "full_form": "KYC Registration Agency",
+    "meaning": "A SEBI-registered central locker that stores your verified KYC identity and address documents. Thanks to KRAs, you do KYC only once — any new broker or mutual fund simply pulls your verified record instead of asking for everything again.",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "KRAs"
+    ],
+    "page": "pp. 23, 29"
+  },
+  {
+    "id": "iop",
+    "term": "IOP",
+    "full_form": "Interoperability (of KRAs / CCs)",
+    "meaning": "Literally 'ability to work smoothly across systems'. For KRAs, it means one KRA shares your KYC record with another. For Clearing Corporations (implemented June 2019), it lets your single chosen CC settle trades done across multiple stock exchanges (excluding commodity derivatives and IFSC).",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "Interoperability"
+    ],
+    "page": "pp. 23, 117, 145, 220"
+  },
+  {
+    "id": "kua",
+    "term": "KUA",
+    "full_form": "KYC User Agency",
+    "meaning": "An organisation officially approved by UIDAI to check your Aadhaar details using a one-time password (OTP). For mutual funds, CAMS and KFinTech act as KUAs so investors can finish eKYC digitally without paperwork or in-person verification.",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "p. 182"
+  },
+  {
+    "id": "amc",
+    "term": "AMC",
+    "full_form": "Asset Management Company",
+    "meaning": "The specialist company hired by a mutual fund trust to launch schemes, decide which stocks or bonds to buy/sell, and handle day-to-day operations. All fund managers are employees of the AMC, which earns a management fee inside the Total Expense Ratio (TER).",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "AMCs"
+    ],
+    "page": "pp. 169, 214"
+  },
+  {
+    "id": "amfi",
+    "term": "AMFI",
+    "full_form": "Association of Mutual Funds in India",
+    "meaning": "The official industry body representing mutual fund houses in India. It sets ethical best practices and codes of conduct, issues ARN licences to MF distributors, and updates the 6-monthly Large/Mid/Small Cap company rank list on its website.",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "pp. 171 fn. 59, 193, 214"
+  },
+  {
+    "id": "mb",
+    "term": "MB",
+    "full_form": "Merchant Banker",
+    "meaning": "A SEBI-registered investment-banking specialist who guides a company through raising money from the public. They check the company's claims (due diligence), draft the offer documents, coordinate underwriters and manage the launch of an IPO or bond issue.",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "Merchant Banker"
+    ],
+    "page": "pp. 21, 80, 221"
+  },
+  {
+    "id": "brlm",
+    "term": "BRLM",
+    "full_form": "Book Running Lead Manager",
+    "meaning": "The lead Merchant Banker put in charge of running an IPO's demand 'book' during book building. The BRLM collects all investor bids, coordinates the issue syndicate, and helps determine the final cut-off price.",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "pp. 80, 95, 216"
+  },
+  {
+    "id": "pd",
+    "term": "PD",
+    "full_form": "Primary Dealer",
+    "meaning": "A specialised financial firm licensed by the RBI — NOT registered with SEBI — whose job is to underwrite (guarantee to buy) and actively trade Government Securities (G-secs) so government bond auctions always succeed smoothly.",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "Primary Dealer",
+      "PDs"
+    ],
+    "page": "pp. 21, 81"
+  },
+  {
+    "id": "ap",
+    "term": "AP",
+    "full_form": "Authorised Person",
+    "meaning": "A partner or local office approved by a stock exchange to introduce clients and help them trade through a registered stock broker. 'Authorised Person' is simply the modern name for what used to be called a 'sub-broker'.",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "APs"
+    ],
+    "page": "pp. 21, 120"
+  },
+  {
+    "id": "tm",
+    "term": "TM",
+    "full_form": "Trading Member",
+    "meaning": "A registered broker of a stock exchange who is allowed to enter buy and sell orders directly onto the exchange's trading screen — either for clients or on the firm's own account.",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "Trading Member"
+    ],
+    "page": "pp. 116, 203, 224"
+  },
+  {
+    "id": "cm",
+    "term": "CM",
+    "full_form": "Clearing Member",
+    "meaning": "A member of a Clearing Corporation responsible for settling trades (paying cash and delivering shares) and depositing required margins for itself and the Trading Members who clear through it.",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "Clearing Member"
+    ],
+    "page": "pp. 203, 206, 218"
+  },
+  {
+    "id": "tm_cm",
+    "term": "TM-CM",
+    "full_form": "Trading Member – Clearing Member",
+    "meaning": "In derivatives markets, a full-capability member who does BOTH jobs: executes trades on the exchange AND settles trades — not just its own, but also those of other smaller Trading Members.",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "p. 206"
+  },
+  {
+    "id": "pcm",
+    "term": "PCM",
+    "full_form": "Professional Clearing Member",
+    "meaning": "A clearing specialist (usually a large bank or custodian) that does NOT place buy/sell trades on the exchange at all — its only role is to clear and settle trades for other Trading Members and big institutions.",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "p. 206"
+  },
+  {
+    "id": "scm",
+    "term": "SCM",
+    "full_form": "Self-Clearing Member",
+    "meaning": "A broker that is allowed to trade and settle ONLY its own trades (and its own clients' trades), unlike a TM-CM which can also settle trades for other brokers.",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "p. 206"
+  },
+  {
+    "id": "qsb",
+    "term": "QSB",
+    "full_form": "Qualified Stock Broker",
+    "meaning": "A major stock broker designated by SEBI due to its large size and client reach, held to extra operational responsibilities — such as enabling Secondary Market ASBA / UPI Block (effective February 1, 2025).",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "QSBs"
+    ],
+    "page": "p. 146"
+  },
+  {
+    "id": "scsb",
+    "term": "SCSB",
+    "full_form": "Self-Certified Syndicate Bank",
+    "meaning": "An approved bank authorised to handle ASBA applications for IPOs and MF NFOs. When you apply, the SCSB simply locks (blocks) the application cash inside your own bank account until allotment — so your money keeps earning bank interest while you wait.",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "SCSBs"
+    ],
+    "page": "pp. 95, 98"
+  },
+  {
+    "id": "pm",
+    "term": "PM",
+    "full_form": "Portfolio Manager",
+    "meaning": "A SEBI-registered specialist who manages a customised investment portfolio for individual clients. A 'discretionary' PM can buy and sell independently within the agreed plan, whereas a 'non-discretionary' PM advises first and acts only on client instruction.",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "Portfolio Manager"
+    ],
+    "page": "p. 80"
+  },
+  {
+    "id": "ia",
+    "term": "IA",
+    "full_form": "Investment Adviser",
+    "meaning": "A SEBI-registered professional whose job is strictly to give unbiased investment advice suited to a client's goals and risk appetite (different from a broker who simply executes buy/sell orders).",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "p. 21"
+  },
+  {
+    "id": "cra",
+    "term": "CRA",
+    "full_form": "Credit Rating Agency",
+    "meaning": "An independent SEBI-registered agency that assigns grades (like AAA, AA+, AA) to corporate bonds showing how safe or risky repayment is. CRAs also provide optional IPO Grading on a 1-to-5 scale.",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "CRAs"
+    ],
+    "page": "pp. 21, 89, 104"
+  },
+  {
+    "id": "custodian",
+    "term": "Custodian",
+    "full_form": "Custodian",
+    "meaning": "A specialised bank or institution hired to physically/electronically guard the cash and securities belonging to mutual funds or large institutions, and to settle their trades. Because of custodians, investors' MF money never sits inside the AMC's own bank account.",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "pp. 170, 219"
+  },
+  {
+    "id": "underwriter",
+    "term": "Underwriter",
+    "full_form": "Underwriter",
+    "meaning": "A financial intermediary who signs a promise to buy leftover shares if the public does not subscribe to an issue fully. In fixed-price issues underwriting is optional; in book-built issues it is mandatory (except the 75% QIB portion under Reg 6(2)).",
+    "category": "Market & Intermediary",
+    "aliases": [
+      "Underwriting"
+    ],
+    "page": "pp. 89, 224"
+  },
+  {
+    "id": "debenture_trustee",
+    "term": "Debenture Trustee",
+    "full_form": "Debenture Trustee",
+    "meaning": "An independent protector appointed whenever a company issues debentures/bonds to the public. If the company defaults — or if at least 1/10th of bondholders ask — the trustee must call a bondholders' meeting to safeguard investors' rights.",
+    "category": "Market & Intermediary",
+    "aliases": [],
+    "page": "pp. 22, 81, 104"
+  },
+  {
+    "id": "fv",
+    "term": "FV",
+    "full_form": "Face Value (Par / Nominal Value)",
+    "meaning": "The official 'starting label value' printed on a share or bond certificate (commonly ₹1, ₹2, ₹5 or ₹10 for shares; ₹100 for many bonds; ₹10 for MF units). Importantly, dividend percentages are always calculated on Face Value — NOT on the live market price.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "Face Value"
+    ],
+    "page": "pp. 39, 44, 220"
+  },
+  {
+    "id": "cmp",
+    "term": "CMP",
+    "full_form": "Current Market Price",
+    "meaning": "The live price at which a share or bond is actually being bought and sold on the stock exchange right now (also written as MP). It constantly moves with news, profits and investor demand.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "MP"
+    ],
+    "page": "pp. 57, 66, 148"
+  },
+  {
+    "id": "eps",
+    "term": "EPS",
+    "full_form": "Earnings Per Share",
+    "meaning": "How much net profit a company earned for each individual equity share, found by dividing Profit After Tax (PAT) by the total number of shares. Higher EPS means more profit backing each share you own.",
+    "category": "Securities & Valuation",
+    "aliases": [],
+    "page": "p. 66"
+  },
+  {
+    "id": "pe",
+    "term": "PE",
+    "full_form": "Price-to-Earnings Ratio",
+    "meaning": "Found by dividing Market Price by EPS — it tells you how many rupees investors are paying today for every ₹1 of a company's annual profit. The workbook notes a market PE of 22× or more may look expensive (overvalued), while 12× or below may look cheap (undervalued).",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "P/E",
+      "P/E Ratio"
+    ],
+    "page": "pp. 66–67"
+  },
+  {
+    "id": "bvps",
+    "term": "BVPS",
+    "full_form": "Book Value Per Share",
+    "meaning": "A company's net worth (total assets minus total liabilities on its accounting books) divided by its total equity shares. Think of it as what one share would be worth purely on paper based on historical accounting.",
+    "category": "Securities & Valuation",
+    "aliases": [],
+    "page": "p. 67"
+  },
+  {
+    "id": "pbv",
+    "term": "PBV",
+    "full_form": "Price-to-Book Value Ratio",
+    "meaning": "Market Price divided by Book Value Per Share (BVPS). A ratio below 1 can suggest the stock trades cheaper than its accounting value — though be cautious because balance sheets record assets at old cost minus depreciation, not always current selling price.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "P/BV"
+    ],
+    "page": "p. 67"
+  },
+  {
+    "id": "dps",
+    "term": "DPS",
+    "full_form": "Dividend Per Share",
+    "meaning": "The actual rupee dividend paid for each share you hold. Always compute it as (Declared Dividend % × Face Value) — for example, a 40% dividend on a ₹10 Face Value share pays ₹4 per share, even if the share trades at ₹200!",
+    "category": "Securities & Valuation",
+    "aliases": [],
+    "page": "p. 67"
+  },
+  {
+    "id": "dividend_yield",
+    "term": "Dividend Yield",
+    "full_form": "Dividend Yield",
+    "meaning": "Shows what percentage cash return you earn from dividends compared to the price you pay to buy the share: (DPS ÷ Market Price) × 100. For example, ₹4 dividend on a ₹200 stock is a 2% yield. Because price is in the bottom, yields fall in bull markets and rise in bear markets.",
+    "category": "Securities & Valuation",
+    "aliases": [],
+    "page": "p. 67"
+  },
+  {
+    "id": "dvr",
+    "term": "DVR",
+    "full_form": "Differential Voting Rights",
+    "meaning": "A special class of equity shares that carry different (usually fewer) voting rights than regular shares. Because buyers give up some voting say in company meetings, companies typically reward them with a higher dividend rate.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "DVRs"
+    ],
+    "page": "p. 41"
+  },
+  {
+    "id": "esop",
+    "term": "ESOP",
+    "full_form": "Employee Stock Ownership Plan",
+    "meaning": "A perk where a company grants shares (or options to buy shares) to its own employees. It turns staff into part-owners so they benefit directly when the company grows and its share price rises.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "ESOPs"
+    ],
+    "page": "p. 39"
+  },
+  {
+    "id": "pat",
+    "term": "PAT",
+    "full_form": "Profit After Tax",
+    "meaning": "The final net profit left at the bottom of a company's profit-and-loss statement after paying all operating expenses, loan interest and taxes. This leftover profit belongs to equity shareholders and is divided by share count to get EPS.",
+    "category": "Securities & Valuation",
+    "aliases": [],
+    "page": "p. 66"
+  },
+  {
+    "id": "agm",
+    "term": "AGM",
+    "full_form": "Annual General Meeting",
+    "meaning": "A company's mandatory yearly meeting where shareholders review results, ask questions and vote on key decisions like electing directors or approving dividends (voting also happens by postal ballot or e-voting).",
+    "category": "Securities & Valuation",
+    "aliases": [],
+    "page": "p. 40"
+  },
+  {
+    "id": "bod",
+    "term": "BoD",
+    "full_form": "Board of Directors",
+    "meaning": "The elected leadership group (including independent directors) chosen by shareholders to supervise company managers and protect owners' long-term interests.",
+    "category": "Securities & Valuation",
+    "aliases": [],
+    "page": "p. 40"
+  },
+  {
+    "id": "dcf",
+    "term": "DCF",
+    "full_form": "Discounted Cash Flow",
+    "meaning": "A classic valuation method that estimates a company's true worth today by forecasting the cash it will generate in future years and 'discounting' those future rupees back to today's value (because ₹1 later is worth less than ₹1 today).",
+    "category": "Securities & Valuation",
+    "aliases": [],
+    "page": "p. 69"
+  },
+  {
+    "id": "eic",
+    "term": "EIC",
+    "full_form": "Economy – Industry – Company Framework",
+    "meaning": "A 3-step method for analysing a stock before investing: look at the overall Economy, the Industry/sector, and the specific Company. 'Top-down' starts with Economy → Industry → Company; 'Bottom-up' flips it to pick strong Companies first.",
+    "category": "Securities & Valuation",
+    "aliases": [],
+    "page": "p. 69"
+  },
+  {
+    "id": "tvm",
+    "term": "TVM",
+    "full_form": "Time Value of Money",
+    "meaning": "The core finance idea that ₹1,000 in your hand today is worth MORE than ₹1,000 received two years from now — because today's money can earn interest meanwhile (at 8% simple interest, ₹1,000 today grows to ₹1,160 in 2 years).",
+    "category": "Securities & Valuation",
+    "aliases": [],
+    "page": "p. 70"
+  },
+  {
+    "id": "zcb",
+    "term": "ZCB",
+    "full_form": "Zero Coupon Bond",
+    "meaning": "A bond that pays NO regular yearly/half-yearly interest ('zero coupon'). Instead, you buy it at a steep discount (say ₹85.80) and receive full Face Value (₹100) at maturity — your profit is simply the difference between the two prices.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "ZCBs"
+    ],
+    "page": "pp. 45, 49"
+  },
+  {
+    "id": "frb",
+    "term": "FRB",
+    "full_form": "Floating Rate Bond",
+    "meaning": "A bond whose interest rate does NOT stay fixed for life. Instead, its coupon resets periodically (say every 6 months) to track a market benchmark such as 1-year G-sec + 50 bps or MIBOR — helpful when interest rates keep changing.",
+    "category": "Securities & Valuation",
+    "aliases": [],
+    "page": "pp. 42, 46, 49"
+  },
+  {
+    "id": "iib",
+    "term": "IIB",
+    "full_form": "Inflation Indexed Bond",
+    "meaning": "A special government bond built to protect savers from rising living costs (inflation). Its payouts or principal adjust with inflation so the real buying power of your money doesn't quietly shrink over time.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "IIBs"
+    ],
+    "page": "p. 49"
+  },
+  {
+    "id": "t_bill",
+    "term": "T-Bill",
+    "full_form": "Treasury Bill",
+    "meaning": "Short-term IOUs issued ONLY by the Central Government (never State Govts) via RBI auctions in 91-day, 182-day and 364-day maturities. They pay no regular coupon — they are sold at a discount and redeemed at full face value, and carry virtually zero default risk.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "T-Bills",
+      "T-bill",
+      "T-bills"
+    ],
+    "page": "pp. 48–49, 83"
+  },
+  {
+    "id": "cd",
+    "term": "CD",
+    "full_form": "Certificate of Deposit",
+    "meaning": "A short-term money-market security (up to 1 year) issued by banks. It works like a bank FD, with one huge upgrade: a CD is standardised and freely transferable, so you can sell it to another investor before maturity — unlike a regular FD.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "CDs"
+    ],
+    "page": "pp. 16, 48"
+  },
+  {
+    "id": "cp",
+    "term": "CP",
+    "full_form": "Commercial Paper",
+    "meaning": "A short-term IOU (up to 364 days; 90-day is the most popular) issued by companies to borrow cash for working capital. CPs are unsecured (no physical collateral) and credit-rated, sold at a discount and repaid at face value.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "CPs"
+    ],
+    "page": "pp. 48–49"
+  },
+  {
+    "id": "icd",
+    "term": "ICD",
+    "full_form": "Inter-Corporate Deposit",
+    "meaning": "A private, short-term cash deposit/loan given directly by one company to another. It is explicitly NOT classified as a 'security' under SCRA Sec. 2(h), so it stays outside stock-exchange trading.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "ICDs"
+    ],
+    "page": "pp. 17, 48"
+  },
+  {
+    "id": "repo",
+    "term": "Repo",
+    "full_form": "Repurchase Agreement",
+    "meaning": "A short-term cash loan backed by securities (usually bonds). One side 'sells' bonds today for cash and simultaneously agrees to buy them back shortly later at a slightly higher price (the price gap acts as interest). The opposite side is a Reverse Repo.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "Reverse Repo",
+      "Tri-party Repo"
+    ],
+    "page": "p. 48"
+  },
+  {
+    "id": "g_sec",
+    "term": "G-Sec",
+    "full_form": "Government Security",
+    "meaning": "Long-term bonds (1–40 years; includes dated securities, FRBs, ZCBs and IIBs) issued by Central or State Governments via RBI auctions to fund budget needs. Central G-secs carry no default risk and make up over 90% of all long-term debt trading in India.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "G-Secs",
+      "G-sec",
+      "G-secs",
+      "G-SEC"
+    ],
+    "page": "pp. 49–50, 114"
+  },
+  {
+    "id": "sgb",
+    "term": "SGB",
+    "full_form": "Sovereign Gold Bond",
+    "meaning": "A Central Government bond whose value tracks the price of gold. It lets investors get gold exposure in paper/demat form issued by the government rather than storing physical jewellery or coins.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "SGBs"
+    ],
+    "page": "p. 83"
+  },
+  {
+    "id": "ncd",
+    "term": "NCD",
+    "full_form": "Non-Convertible Debenture",
+    "meaning": "A regular corporate bond that stays a loan until it matures — it CANNOT be converted into equity shares. Because holders don't get share upside, NCDs usually pay higher coupon interest (with regular or cumulative payout options) than convertible debentures.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "NCDs"
+    ],
+    "page": "p. 51"
+  },
+  {
+    "id": "fcd",
+    "term": "FCD",
+    "full_form": "Fully Convertible Debenture",
+    "meaning": "A hybrid bond that automatically converts 100% into equity shares on a pre-decided date, ratio and price. You start as a lender earning interest, and end up completely as a shareholder.",
+    "category": "Securities & Valuation",
+    "aliases": [],
+    "page": "p. 54"
+  },
+  {
+    "id": "pcd",
+    "term": "PCD",
+    "full_form": "Partly Convertible Debenture",
+    "meaning": "A hybrid bond split into two parts: one slice converts into company shares later, while the remaining slice stays a regular bond earning interest until repaid in cash.",
+    "category": "Securities & Valuation",
+    "aliases": [],
+    "page": "p. 54"
+  },
+  {
+    "id": "ocd",
+    "term": "OCD",
+    "full_form": "Optionally Convertible Debenture",
+    "meaning": "A flexible hybrid bond that gives the investor a choice at a future date: either convert the bond into equity shares (great if the share price soared!) or refuse conversion and simply collect the loan repayment in cash.",
+    "category": "Securities & Valuation",
+    "aliases": [],
+    "page": "p. 54"
+  },
+  {
+    "id": "fccb",
+    "term": "FCCB",
+    "full_form": "Foreign Currency Convertible Bond",
+    "meaning": "A bond sold by an Indian company to overseas investors in a foreign currency (like USD) that can be converted into Indian equity shares at a premium later. Under FEMA / 1993 Scheme, minimum maturity is 5 years, and issue expenses are capped at 4% (public) or 2% (private placement).",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "FCCBs"
+    ],
+    "page": "p. 57"
+  },
+  {
+    "id": "adr",
+    "term": "ADR",
+    "full_form": "American Depository Receipt",
+    "meaning": "A US-listed certificate (e.g., on NYSE) representing shares of an overseas company such as an Indian firm. It lets US investors buy Indian stocks easily in US dollars, allows two-way fungibility, and normally carries no voting rights.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "ADRs"
+    ],
+    "page": "pp. 55–56"
+  },
+  {
+    "id": "gdr",
+    "term": "GDR",
+    "full_form": "Global Depository Receipt",
+    "meaning": "Just like an ADR — a certificate representing an Indian company's shares for overseas investors — except GDRs are listed and traded OUTSIDE the United States. Holders normally get no voting rights.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "GDRs"
+    ],
+    "page": "pp. 55–56"
+  },
+  {
+    "id": "idr",
+    "term": "IDR",
+    "full_form": "Indian Depository Receipt",
+    "meaning": "The reverse of an ADR/GDR: an INR-denominated certificate listed in India representing shares of a FOREIGN company. Key exam trap: only resident Indians may buy IDRs — FPIs are NOT permitted.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "IDRs"
+    ],
+    "page": "p. 56"
+  },
+  {
+    "id": "egr",
+    "term": "EGR",
+    "full_form": "Electronic Gold Receipt",
+    "meaning": "A paperless, demat-form receipt representing real physical gold stored safely with a SEBI-registered Vault Manager (recognised as a security under SCRA in Dec 2021). It lets you buy and sell gold transparently on the Gold Exchange like shares.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "EGRs"
+    ],
+    "page": "pp. 16 fn. 3, 36–37"
+  },
+  {
+    "id": "zczp",
+    "term": "ZCZP",
+    "full_form": "Zero Coupon Zero Principal",
+    "meaning": "A unique instrument listed on the Social Stock Exchange (recognised July 2022) used by Non-Profit Organisations (NPOs) to raise funds. Buyers receive NO interest and NO principal repayment — the 'return' is purely measurable social impact.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "ZCZPs",
+      "Zero Coupon Zero Principal"
+    ],
+    "page": "pp. 16 fn. 4, 37"
+  },
+  {
+    "id": "ulip",
+    "term": "ULIP",
+    "full_form": "Unit Linked Insurance Plan",
+    "meaning": "A bundled product combining life insurance with market-linked investments. Even though part of your money goes into funds, ULIPs are EXPLICITLY excluded from being 'securities' under SCRA Section 2(h).",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "ULIPs"
+    ],
+    "page": "p. 15"
+  },
+  {
+    "id": "reit",
+    "term": "REIT",
+    "full_form": "Real Estate Investment Trust",
+    "meaning": "A trust that pools investor money to own and rent out income-generating real estate (like offices or malls), trading on exchanges like a share. Effective Jan 1, 2026, REITs count as 'equity-related' for mutual fund investments.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "REITs"
+    ],
+    "page": "pp. 20, 84 fn. 16"
+  },
+  {
+    "id": "invit",
+    "term": "InvIT",
+    "full_form": "Infrastructure Investment Trust",
+    "meaning": "A trust that pools investor money into big infrastructure assets (roads, power transmission, pipelines) paying regular cash flows. Effective Jan 1, 2026, InvITs count as 'hybrid' instruments for mutual fund investments (allowed in hybrid residual allocation except arbitrage funds).",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "InvITs"
+    ],
+    "page": "pp. 20, 83–84 fn. 16, 177"
+  },
+  {
+    "id": "aif",
+    "term": "AIF",
+    "full_form": "Alternative Investment Fund",
+    "meaning": "A privately pooled investment vehicle for large/sophisticated investors that invests outside everyday retail mutual-fund rules. AIFs are also among the eligible entities allowed to help fill up to a 10% shortfall in IPO promoters' 20% MPC.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "AIFs"
+    ],
+    "page": "pp. 20, 83, 87"
+  },
+  {
+    "id": "fvci",
+    "term": "FVCI",
+    "full_form": "Foreign Venture Capital Investor",
+    "meaning": "An overseas investor specialising in funding young, growing Indian businesses and start-ups. FVCIs can participate in Indian primary markets and fill up to a 10% shortfall in Minimum Promoters' Contribution (May 2024 amendment).",
+    "category": "Securities & Valuation",
+    "aliases": [],
+    "page": "pp. 84, 87"
+  },
+  {
+    "id": "pfi",
+    "term": "PFI",
+    "full_form": "Public Financial Institution",
+    "meaning": "A major government-recognised long-term lender supporting industrial and infrastructure growth. PFIs qualify to file a Shelf Prospectus for public debt issues and can help meet up to 10% of MPC shortfall in an IPO.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "PFIs"
+    ],
+    "page": "pp. 87, 103, 176"
+  },
+  {
+    "id": "scb",
+    "term": "SCB",
+    "full_form": "Scheduled Commercial Bank",
+    "meaning": "A mainline regulated bank listed in RBI's Second Schedule (public or private sector). SCBs can bid competitively in RBI G-sec auctions, issue debt using a Shelf Prospectus, and help fill up to 10% of MPC shortfall.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "SCBs"
+    ],
+    "page": "pp. 87, 103, 105"
+  },
+  {
+    "id": "nbfc",
+    "term": "NBFC",
+    "full_form": "Non-Banking Financial Company",
+    "meaning": "A company that provides loans, leases or vehicle financing like a bank, without holding a full bank licence (so it cannot offer regular cheque-book savings accounts). Many Indian corporate bonds are issued by NBFCs, and they are eligible for Shelf Prospectus.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "NBFCs"
+    ],
+    "page": "pp. 83, 103, 108"
+  },
+  {
+    "id": "hfc",
+    "term": "HFC",
+    "full_form": "Housing Finance Company",
+    "meaning": "A specialised finance company focused on giving home loans. Note the exam distinction: HFC public deposits are NOT SCRA securities, though HFC bonds are, and HFCs may use a Shelf Prospectus.",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "HFCs"
+    ],
+    "page": "pp. 17, 103"
+  },
+  {
+    "id": "mibor",
+    "term": "MIBOR",
+    "full_form": "Mumbai Interbank Offer Rate",
+    "meaning": "The average interest rate at which nearly 30 major Indian banks quote to lend short-term money to one another in Mumbai. Markets use MIBOR as a benchmark for floating-rate bonds and to compute the opening theoretical base price of equity options.",
+    "category": "Securities & Valuation",
+    "aliases": [],
+    "page": "pp. 42, 207, 222"
+  },
+  {
+    "id": "psu",
+    "term": "PSU",
+    "full_form": "Public Sector Undertaking",
+    "meaning": "A company largely owned by the Central or State Government. PSUs issue taxable bonds, tax-free infrastructure bonds and sometimes sell existing government shares to the public through Offer for Sale (disinvestment).",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "PSUs"
+    ],
+    "page": "pp. 20, 50, 82"
+  },
+  {
+    "id": "fpi",
+    "term": "FPI",
+    "full_form": "Foreign Portfolio Investor",
+    "meaning": "An overseas institutional fund (like a global pension fund or foreign mutual fund) registered to buy Indian stocks, bonds and derivatives. Remember one key restriction: FPIs are NOT allowed to invest in Indian Depository Receipts (IDRs).",
+    "category": "Securities & Valuation",
+    "aliases": [
+      "FPIs"
+    ],
+    "page": "pp. 18, 56, 84, 159"
+  },
+  {
+    "id": "ipo",
+    "term": "IPO",
+    "full_form": "Initial Public Offering",
+    "meaning": "The very first time an unlisted private company sells equity shares to the general public and gets listed on a stock exchange. It can create brand-new shares (Fresh Issue), let existing owners sell theirs (OFS), or combine both.",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "p. 90"
+  },
+  {
+    "id": "fpo",
+    "term": "FPO",
+    "full_form": "Follow-on Public Offering",
+    "meaning": "When a company that is ALREADY listed on the stock exchange comes back to the public market to sell another batch of shares (either raising fresh capital or selling existing promoters' holdings).",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "p. 91"
+  },
+  {
+    "id": "ofs",
+    "term": "OFS",
+    "full_form": "Offer for Sale",
+    "meaning": "A public share sale where EXISTING owners (founders, early investors or the government in PSU disinvestment) sell their own shares to the public. Crucially, the company issues no new shares and receives ZERO fresh cash — money goes straight to the selling owners.",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "pp. 90–91, 222"
+  },
+  {
+    "id": "drhp",
+    "term": "DRHP",
+    "full_form": "Draft Red Herring Prospectus",
+    "meaning": "The first draft 'info booklet' (referred to in the workbook as the 'draft offer document') a company files with SEBI before launching an IPO. It contains business details, financials and risks so SEBI and the public can scrutinise and comment before final approval is given.",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "pp. 97, 103"
+  },
+  {
+    "id": "rhp",
+    "term": "RHP",
+    "full_form": "Red Herring Prospectus",
+    "meaning": "The updated prospectus used in a book-built IPO after SEBI review. It contains almost every detail investors need — EXCEPT the final share price and exact share count, which remain blank until bidding finishes and discovers the cut-off price.",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "pp. 96, 222"
+  },
+  {
+    "id": "loo",
+    "term": "LOO",
+    "full_form": "Letter of Offer",
+    "meaning": "The official offer document sent to existing shareholders when a company announces a Rights Issue (part of the 'Offer Document' definition under SEBI ICDR 2018).",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "pp. 102, 222"
+  },
+  {
+    "id": "ppm",
+    "term": "PPM",
+    "full_form": "Private Placement Memorandum",
+    "meaning": "The official disclosure booklet uploaded onto the Electronic Book Provider (EBP) platform before a big private bond sale — at least 2 working days before opening for repeat issuers, or 5 working days for first-time issuers.",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "p. 108"
+  },
+  {
+    "id": "rii",
+    "term": "RII",
+    "full_form": "Retail Individual Investor",
+    "meaning": "An everyday individual investor applying for ₹2 lakh or less in a public equity issue. Under Reg 6(1) book-built IPOs, at least 35% is reserved for RIIs (≤10% under Reg 6(2); ≥50% in fixed-price issues).",
+    "category": "Primary Market",
+    "aliases": [
+      "RIIs"
+    ],
+    "page": "pp. 84, 93"
+  },
+  {
+    "id": "nib",
+    "term": "NIB",
+    "full_form": "Non-Institutional Bidder / Investor",
+    "meaning": "Any investor applying for MORE than ₹2 lakh in an IPO who is not a QIB (for example, wealthy individuals or corporates). Since April 1, 2022, the NII bucket splits 1/3rd for bids between >₹2L–₹10L and 2/3rds for bids >₹10L.",
+    "category": "Primary Market",
+    "aliases": [
+      "NII",
+      "NIIs",
+      "NIBs"
+    ],
+    "page": "pp. 84, 93"
+  },
+  {
+    "id": "qib",
+    "term": "QIB",
+    "full_form": "Qualified Institutional Buyer",
+    "meaning": "Large, sophisticated institutional investors (mutual funds, banks, insurers, FPIs) in an IPO. Under Reg 6(1) they get up to 50%; under Reg 6(2) (non-profitability route) they must get at least 75% — and that 75% portion cannot be underwritten.",
+    "category": "Primary Market",
+    "aliases": [
+      "QIBs"
+    ],
+    "page": "pp. 84, 89, 93"
+  },
+  {
+    "id": "mpc",
+    "term": "MPC",
+    "full_form": "Minimum Promoters' Contribution",
+    "meaning": "SEBI's 'skin in the game' rule requiring founders/promoters to hold at least 20% of post-issue capital in an IPO, locked in for 18 months (or 3 years if most proceeds go to capex). If promoters fall short, eligible institutions may cover up to 10% (May 2024 amend.).",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "pp. 87–88"
+  },
+  {
+    "id": "mps",
+    "term": "MPS",
+    "full_form": "Minimum Public Shareholding",
+    "meaning": "The SCRR rule requiring listed companies to ensure at least 25% of their shares are owned by the public (so founders can't hoard everything and starve liquidity). Huge IPOs (>₹4,000 cr) can start at 10% and reach 25% within 3 years.",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "pp. 88, 107"
+  },
+  {
+    "id": "nta",
+    "term": "NTA",
+    "full_form": "Net Tangible Assets",
+    "meaning": "A company's real, physical assets (like land, factories, machines — not goodwill or brand hype) minus liabilities. To take the standard IPO Profitability Route, a company needs NTA of at least ₹3 cr in each of the previous 3 years (with ≤50% kept as cash/monetary assets unless committed or 100% OFS).",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "p. 86"
+  },
+  {
+    "id": "sr",
+    "term": "SR",
+    "full_form": "Superior Rights Equity Shares",
+    "meaning": "Special founder shares carrying extra voting power per share compared to ordinary shares. Because of this imbalance, a company with SR shares can list ordinary shares ONLY on the Main Board (never on the SME platform), and SR shares must be listed too.",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "pp. 87–88"
+  },
+  {
+    "id": "asba",
+    "term": "ASBA",
+    "full_form": "Application Supported by Blocked Amount",
+    "meaning": "A smart, mandatory payment method for IPOs, Rights, QIPs and MF NFOs. Instead of transferring cash out of your bank account upfront and chasing refunds later, your bank simply freezes ('blocks') the money in your own account — earning bank interest — and debits ONLY the exact amount allotted.",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "pp. 98, 185 fn. 69"
+  },
+  {
+    "id": "upi",
+    "term": "UPI",
+    "full_form": "Unified Payments Interface",
+    "meaning": "India's instant mobile payment system, integrated into ASBA so individuals can approve IPO cash blocks right on their phone (mandatory up to ₹5 lakh eff. May 1, 2022). Since Feb 1, 2025, UPI Block also extends to secondary-market trading via QSBs.",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "pp. 98, 146"
+  },
+  {
+    "id": "gso",
+    "term": "GSO",
+    "full_form": "Green Shoe Option",
+    "meaning": "A 30-day post-listing price-stabilisation safety tool allowing an IPO issuer to allot up to 15% extra shares into a separate account. If the newly listed share price dips below issue price, the stabilising agent buys shares back to support the price.",
+    "category": "Primary Market",
+    "aliases": [
+      "Green Shoe Option"
+    ],
+    "page": "pp. 100, 220"
+  },
+  {
+    "id": "boa",
+    "term": "BoA",
+    "full_form": "Basis of Allotment",
+    "meaning": "The final approved sharing formula when an IPO gets more applications than shares available (oversubscribed). Finalised with the stock exchange, it determines exactly how many shares each bidder category receives (e.g., 1.52× oversubscription allocates 20 shares for a 30-share bid).",
+    "category": "Primary Market",
+    "aliases": [
+      "Basis of Allotment"
+    ],
+    "page": "pp. 99–100, 215"
+  },
+  {
+    "id": "re",
+    "term": "RE",
+    "full_form": "Rights Entitlement",
+    "meaning": "When a company announces a Rights Issue, every existing shareholder gets tradable coupons called REs showing how many discounted shares they may buy. If you don't want to buy the new shares yourself, you can sell your REs directly on the stock exchange before the issue closes.",
+    "category": "Primary Market",
+    "aliases": [
+      "REs"
+    ],
+    "page": "p. 102"
+  },
+  {
+    "id": "qip",
+    "term": "QIP",
+    "full_form": "Qualified Institutions Placement",
+    "meaning": "A fast-track way for a company already listed for at least 1 year to raise equity quickly exclusively from QIBs (special resolution needed, ASBA only, min 10% kept for Mutual Funds). Allotted shares can be sold only on recognised stock exchanges for 1 year.",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "p. 107"
+  },
+  {
+    "id": "ebp",
+    "term": "EBP",
+    "full_form": "Electronic Book Provider",
+    "meaning": "An online bidding platform designed to bring transparency to large private corporate bond sales. It is compulsory whenever a single/shelf/annual aggregate debt private placement hits ₹50 cr or more, the issuer is under 3 years old, or it's bank/NBFC non-equity regulatory capital debt.",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "pp. 107–108"
+  },
+  {
+    "id": "drr",
+    "term": "DRR",
+    "full_form": "Debenture Redemption Reserve",
+    "meaning": "A cash/profit reserve a company sets aside over time to make sure it has money ready to repay debenture holders when their bonds mature (cited on p. 104 — check current exemptions).",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "p. 104"
+  },
+  {
+    "id": "sgl",
+    "term": "SGL",
+    "full_form": "Subsidiary General Ledger",
+    "meaning": "An electronic ownership ledger maintained at the RBI specifically for banks and Primary Dealers to hold and settle Government Securities (G-secs) safely without paper certificates.",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "pp. 105, 114"
+  },
+  {
+    "id": "roc",
+    "term": "RoC",
+    "full_form": "Registrar of Companies",
+    "meaning": "The official government registry office (under MCA) where companies must file legal documents such as their final prospectus before an IPO and records of private placements.",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "pp. 95, 106"
+  },
+  {
+    "id": "sme",
+    "term": "SME",
+    "full_form": "Small and Medium Enterprises",
+    "meaning": "A dedicated, lighter-sized stock exchange platform separate from the Main Board, built to help smaller growing businesses raise capital. Companies holding Superior Rights (SR) shares cannot list here.",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "p. 87"
+  },
+  {
+    "id": "shelf_prospectus",
+    "term": "Shelf Prospectus",
+    "full_form": "Shelf Prospectus",
+    "meaning": "A single master debt prospectus approved once so frequent borrowers (like PFIs, banks, NBFCs/HFCs, IDFs, CBDT tax-free issuers and listed entities) can launch multiple bond tranches over time without re-filing full paperwork every single round.",
+    "category": "Primary Market",
+    "aliases": [],
+    "page": "p. 103"
+  },
+  {
+    "id": "bolt",
+    "term": "BOLT",
+    "full_form": "BSE On-Line Trading",
+    "meaning": "The name of BSE's nationwide electronic screen-based trading system that replaced old physical open-outcry pit shouting in the 1990s.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 124"
+  },
+  {
+    "id": "neat",
+    "term": "NEAT",
+    "full_form": "National Exchange for Automated Trading",
+    "meaning": "The name of NSE's nationwide electronic screen-based order-matching system that matches buyers and sellers anonymously across India in milliseconds.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 124"
+  },
+  {
+    "id": "tws",
+    "term": "TWS",
+    "full_form": "Trader Work Station",
+    "meaning": "The name of the electronic screen-based trading system operated by India's third national exchange, MSEI.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 124"
+  },
+  {
+    "id": "dma",
+    "term": "DMA",
+    "full_form": "Direct Market Access",
+    "meaning": "A facility (introduced in 2008) that lets large institutional investors fire buy/sell orders directly into the exchange order book through a broker's technical pipe — cutting manual delay and protecting secrecy.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "pp. 131, 219"
+  },
+  {
+    "id": "hft",
+    "term": "HFT",
+    "full_form": "High-Frequency Trading",
+    "meaning": "Ultra-fast computerised trading where automated algorithms submit, cancel and modify huge numbers of orders in fractions of a second — often relying on servers parked inside the exchange building (co-location).",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "pp. 125, 220"
+  },
+  {
+    "id": "co_location",
+    "term": "Co-location",
+    "full_form": "Co-location",
+    "meaning": "Literally 'putting your computer right next to the exchange's server' inside the exchange data centre. Even a tiny reduction in cable distance cuts network travel time (latency), giving algorithmic/HFT traders faster order execution.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "pp. 125, 218"
+  },
+  {
+    "id": "isin",
+    "term": "ISIN",
+    "full_form": "International Securities Identification Number",
+    "meaning": "A unique 12-character code (workbook calls it '12-digit') given to every security in the demat system (e.g., HINDALCO is INE038A01020) so exchanges and depositories never confuse two shares or bonds. (Note ⚠: workbook p. 221 says it is allotted 'by SEBI' — check which numbering body actually issues it.)",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "pp. 126, 221"
+  },
+  {
+    "id": "ucc",
+    "term": "UCC",
+    "full_form": "Unique Client Code",
+    "meaning": "A mandatory personal ID code that every stock broker assigns to a KYC-verified investor and submits to the exchange before trading. Every trade gets stamped with your UCC so regulators can trace activity accurately.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 122"
+  },
+  {
+    "id": "kyc",
+    "term": "KYC",
+    "full_form": "Know Your Customer",
+    "meaning": "A mandatory one-time ID and address verification process proving you are who you say you are. Once completed and stored in a KRA, it stays valid across mutual funds, brokers and other capital-market intermediaries.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "pp. 23, 121, 182"
+  },
+  {
+    "id": "ipv",
+    "term": "IPV",
+    "full_form": "In-Person Verification",
+    "meaning": "A verification step during KYC where an authorised person checks that the real investor matches their submitted ID and address documents. Paperless Aadhaar-OTP eKYC eliminates the need for manual IPV.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "pp. 121, 182"
+  },
+  {
+    "id": "ekyc",
+    "term": "eKYC",
+    "full_form": "Electronic Know Your Customer",
+    "meaning": "Digital, paper-free KYC completed online using your Aadhaar number and a one-time password (OTP) via UIDAI-approved KUAs like CAMS or KFinTech. It skips physical forms and manual In-Person Verification.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 182"
+  },
+  {
+    "id": "poa",
+    "term": "PoA",
+    "full_form": "Power of Attorney",
+    "meaning": "An older, broad legal permission that clients used to sign giving brokers wide access to debit shares from their demat account. Because broad access carried misuse risk, SEBI replaced it for routine tasks with the much safer DDPI.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 123"
+  },
+  {
+    "id": "ddpi",
+    "term": "DDPI",
+    "full_form": "Demat Debit and Pledge Instruction",
+    "meaning": "A safer, revocable, narrowly limited replacement for broad PoA. Signing DDPI allows your broker to touch shares in your demat account ONLY for two specific tasks: delivering sold shares on settlement (pay-in) and pledging/repledging shares for margin.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 123"
+  },
+  {
+    "id": "ecn",
+    "term": "ECN",
+    "full_form": "Electronic Contract Note",
+    "meaning": "The digital email version of your official trade bill (Contract Note), issued within 24 hours of trading. With client consent, it comes digitally signed, tamper-proof and password-protected — carrying the exact legal weight of two physical copies.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 134"
+  },
+  {
+    "id": "ioc",
+    "term": "IOC",
+    "full_form": "Immediate or Cancel Order",
+    "meaning": "An impatient order instruction: match whatever quantity is available RIGHT NOW, and instantly cancel any leftover quantity that cannot be filled immediately — it never waits in the order book.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "pp. 126, 205"
+  },
+  {
+    "id": "gtc",
+    "term": "GTC",
+    "full_form": "Good-Till-Cancelled Order",
+    "meaning": "An order that would stay alive day after day until either filled or manually cancelled by the trader. Important exam rule: GTC orders are NOT permitted on Indian stock exchanges (p. 128 — though p. 146 briefly mentions 'Good-till-Date' ⚠).",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "pp. 128, 146"
+  },
+  {
+    "id": "circuit_breaker",
+    "term": "Circuit Breaker",
+    "full_form": "Circuit Breaker",
+    "meaning": "An automatic 'cool-down pause' triggered when stock prices or headline indices surge or crash too fast. Individual stocks use 2/5/10/20% bands; the whole market (Sensex or Nifty 50) pauses on 10% and 15% swings, and shuts for the day on a 20% swing.",
+    "category": "Secondary Market",
+    "aliases": [
+      "CB",
+      "CBs",
+      "Circuit Breakers"
+    ],
+    "page": "pp. 132–133, 218"
+  },
+  {
+    "id": "vwap",
+    "term": "VWAP",
+    "full_form": "Volume-Weighted Average Price",
+    "meaning": "A smarter average price that gives big high-volume trades more weight than tiny trades. Indian markets use VWAP in two exam-hot spots: the 1:45–2:00 PM reference price for Block Deal Window 2, and the last 30-minute average for daily F&O settlement (DSP).",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "pp. 132, 206"
+  },
+  {
+    "id": "stt",
+    "term": "STT",
+    "full_form": "Securities Transaction Tax",
+    "meaning": "A small government tax automatically deducted on exchange trades. Workbook rates: equity delivery 0.1% (both buy & sell), eq MF delivery 0.001% (sell), intraday 0.025% (sell), options sell 0.1% (on premium), option exercise 0.125% (intrinsic value), futures sell 0.02%.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "pp. 135–136, 203"
+  },
+  {
+    "id": "ctt",
+    "term": "CTT",
+    "full_form": "Commodities Transaction Tax",
+    "meaning": "The commodity-market cousin of STT — a small tax levied on commodity derivative trades on Indian exchanges. USD-denominated trades inside GIFT City IFSC are exempt from CTT.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 119"
+  },
+  {
+    "id": "cgt",
+    "term": "CGT",
+    "full_form": "Capital Gains Tax",
+    "meaning": "The income tax charged on the profit you earn when you sell an investment (like shares or funds) for more than you bought it for. Box 4.1 notes USD-denominated IFSC trades enjoy CGT exemption.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 119"
+  },
+  {
+    "id": "gst",
+    "term": "GST",
+    "full_form": "Goods and Services Tax",
+    "meaning": "An 18% indirect tax charged on brokerage commissions in stock trades. Classic exam trap: 18% GST applies ONLY to the broker's fee (e.g., 18% of ₹300 = ₹54), NEVER to the entire ₹1,00,000 share value!",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "pp. 136, 138"
+  },
+  {
+    "id": "var",
+    "term": "VaR",
+    "full_form": "Value at Risk",
+    "meaning": "A statistical safety-margin calculation estimating the biggest likely loss a stock could suffer over a short window (recomputed at least 5 times a day). Exchanges collect VaR upfront so buyers and sellers can cover bad price swings.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "pp. 141, 224"
+  },
+  {
+    "id": "elm",
+    "term": "ELM",
+    "full_form": "Extreme Loss Margin",
+    "meaning": "An extra 3.5% 'shock absorber' margin (Feb 24, 2020) collected on top of VaR to guard against rare, sudden market crashes. Upfront VaR + ELM carries a 20% safe-harbor level with no penalty.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 141"
+  },
+  {
+    "id": "bmc",
+    "term": "BMC",
+    "full_form": "Base Minimum Capital",
+    "meaning": "A mandatory security deposit brokers must keep parked with the stock exchange: ₹10L (prop only), ₹15L (client only), ₹25L (both, no Algo), or ₹50L (with Algo). At least 50% must be cash/cash equivalents, and zero extra trading exposure is allowed on BMC.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 151"
+  },
+  {
+    "id": "sgf",
+    "term": "SGF",
+    "full_form": "Core Settlement Guarantee Fund",
+    "meaning": "A dedicated emergency reserve fund maintained by every Clearing Corporation. If a major Clearing Member ever collapses and fails to pay, Core SGF steps in so innocent counterparties' trades still settle safely.",
+    "category": "Secondary Market",
+    "aliases": [
+      "Core SGF"
+    ],
+    "page": "p. 152"
+  },
+  {
+    "id": "slbm",
+    "term": "SLBM",
+    "full_form": "Securities Lending & Borrowing Mechanism",
+    "meaning": "An exchange-run, Clearing-Corp-guaranteed 'share rental platform' (since 2008) for F&O stocks in demat form (monthly & yearly 2-leg contracts). Long-term holders lend idle shares to earn a fee, while short-sellers borrow shares legally to settle overnight shorts.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "pp. 147–148, 223"
+  },
+  {
+    "id": "igd",
+    "term": "IGD",
+    "full_form": "Investor Grievance Department",
+    "meaning": "The stock exchange's complaint-handling desk for issues with brokers on exchange trades. Note what IGD CANNOT handle: hypothetical/notional lost profits, off-exchange private deals, and 'mental agony' claims.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 154"
+  },
+  {
+    "id": "scores",
+    "term": "SCORES",
+    "full_form": "SEBI Complaints Redress System",
+    "meaning": "SEBI's official online complaint portal where you get a unique registration number, track an Action Taken Report (ATR), and expect resolution within 21 days. Always complain to the broker/company first before escalating here.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 155"
+  },
+  {
+    "id": "atr",
+    "term": "ATR",
+    "full_form": "Action Taken Report",
+    "meaning": "The formal written update filed on SCORES by a broker, company or AMC explaining exactly what action it took to solve your complaint.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 155"
+  },
+  {
+    "id": "odr",
+    "term": "ODR",
+    "full_form": "Online Dispute Resolution",
+    "meaning": "SEBI's digital conciliation and arbitration system (launched July 31, 2023) that lets investors and market participants settle unresolved fights online — faster and cheaper than going to court.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 156"
+  },
+  {
+    "id": "ipf",
+    "term": "IPF",
+    "full_form": "Investor Protection Fund",
+    "meaning": "A Trust run by each STOCK EXCHANGE to educate investors and repay eligible claims if a registered broker defaults and shuts down. Do not confuse with SEBI's IPEF!",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 156"
+  },
+  {
+    "id": "ipef",
+    "term": "IPEF",
+    "full_form": "Investor Protection and Education Fund",
+    "meaning": "A fund managed by SEBI (not the stock exchange!) built from SEBI contributions, government donations, other specified sources and illegal profits seized (disgorged) from wrongdoers. Cheated investors get 7 years to claim restitution refunds from IPEF.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 157"
+  },
+  {
+    "id": "nds_om",
+    "term": "NDS-OM",
+    "full_form": "Negotiated Dealing System – Order Matching",
+    "meaning": "India's anonymous electronic screen for buying and selling Government Securities (G-secs) — owned by RBI and operated by CCIL. In Feb 2025, SEBI brokers gained access via Separate Business Units (SBUs).",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "pp. 114, 157"
+  },
+  {
+    "id": "rfq",
+    "term": "RFQ",
+    "full_form": "Request for Quote",
+    "meaning": "An electronic platform for trading corporate bonds transparently by inviting price quotes from multiple participants (mandatory % for MFs/PMS, extended to debt brokers, AIFs and FPIs).",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 159"
+  },
+  {
+    "id": "apmc",
+    "term": "APMC",
+    "full_form": "Agricultural Produce Market Committee",
+    "meaning": "Local state-government-regulated physical markets ('mandis') where farmers sell crops directly. Commodity physical spot markets in India are regulated by State Governments, not SEBI.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 114"
+  },
+  {
+    "id": "e_nam",
+    "term": "e-NAM",
+    "full_form": "Electronic National Agriculture Market",
+    "meaning": "An online national portal (launched 2016 under the motto 'One Nation, One Market') connecting local APMC farm mandis across India so crops can discover fairer prices nationwide.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 115"
+  },
+  {
+    "id": "bcp",
+    "term": "BCP",
+    "full_form": "Business Continuity Plan",
+    "meaning": "A backup readiness plan — paired with a remote Disaster Recovery Site (DRS) — so vital market institutions like exchanges and depositories keep operating smoothly even if a flood, fire or outage hits their main office.",
+    "category": "Secondary Market",
+    "aliases": [
+      "DRS"
+    ],
+    "page": "p. 120"
+  },
+  {
+    "id": "t+1",
+    "term": "T+1",
+    "full_form": "Trade Day + 1 Business Day Settlement",
+    "meaning": "India's rolling settlement clock (full rollout Jan 27, 2023): if you buy a share on Trade Day (T), cash and shares finish swapping the very next business day (T+1). Optional same-day T+0 settlement also launched in 2024.",
+    "category": "Secondary Market",
+    "aliases": [
+      "T+0"
+    ],
+    "page": "pp. 116, 139"
+  },
+  {
+    "id": "mcap",
+    "term": "MCap",
+    "full_form": "Market Capitalisation",
+    "meaning": "The total market price tag of buying an entire company today, calculated as (Total Issued Shares × Current Market Price). Analysts use MCap to sort Large, Mid & Small Cap stocks and compare total MCap ÷ GDP.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "pp. 148, 221"
+  },
+  {
+    "id": "gdp",
+    "term": "GDP",
+    "full_form": "Gross Domestic Product",
+    "meaning": "The total rupee value of goods and services produced by the entire country in a year. Comparing total stock-market size (MCap) to GDP gives a broad check on whether the market looks stretched or modest.",
+    "category": "Secondary Market",
+    "aliases": [],
+    "page": "p. 148"
+  },
+  {
+    "id": "impact_cost",
+    "term": "Impact Cost",
+    "full_form": "Impact Cost",
+    "meaning": "The hidden 'slippage cost' of buying/selling immediately instead of at the exact midpoint price between best bid and best ask: (Execution Price − Ideal Mid) ÷ Ideal Mid × 100. For example, if bid is ₹350 & ask is ₹400 (mid ₹375), paying ₹400 costs 6.67% impact cost!",
+    "category": "Secondary Market",
+    "aliases": [
+      "Bid-Ask Spread"
+    ],
+    "page": "p. 137"
+  },
+  {
+    "id": "mf",
+    "term": "MF",
+    "full_form": "Mutual Fund",
+    "meaning": "A SEBI-registered trust that pools savings from thousands of investors to buy a diversified basket of shares, bonds or gold managed by professionals (AMC). Even ₹500 gives you proportional ownership as a 'unit holder', with no guaranteed return and zero tax at the fund level (pass-through).",
+    "category": "Mutual Funds",
+    "aliases": [
+      "MFs"
+    ],
+    "page": "pp. 162–163, 167"
+  },
+  {
+    "id": "nav",
+    "term": "NAV",
+    "full_form": "Net Asset Value",
+    "meaning": "The current rupee value of ONE mutual fund unit, updated every business day: (Market Value of Portfolio + Dividend/Interest Income − Fund Expenses) ÷ Total Units. All open-ended buys and sells happen at NAV to keep every investor treated fairly (parity).",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "pp. 164–165"
+  },
+  {
+    "id": "mtm",
+    "term": "MTM",
+    "full_form": "Mark to Market",
+    "meaning": "Re-valuing a mutual fund portfolio (or open futures contract) every day at today's LIVE market price instead of what it originally cost — so investors always see realistic, up-to-date worth.",
+    "category": "Mutual Funds",
+    "aliases": [
+      "Mark to Market"
+    ],
+    "page": "pp. 164, 206, 221"
+  },
+  {
+    "id": "ter",
+    "term": "TER",
+    "full_form": "Total Expense Ratio",
+    "meaning": "The annual running fee charged by a mutual fund (fund-management fees plus operating expenses), expressed as a % of daily average AUM. You never receive a separate bill — a tiny slice is quietly subtracted every day inside the NAV.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 166"
+  },
+  {
+    "id": "aum",
+    "term": "AUM",
+    "full_form": "Assets Under Management",
+    "meaning": "The total current market value of all investor money managed inside a mutual fund scheme or across an entire fund house.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "pp. 166, 184"
+  },
+  {
+    "id": "idcw",
+    "term": "IDCW",
+    "full_form": "Income Distribution cum Capital Withdrawal",
+    "meaning": "The official name SEBI gave to mutual fund 'dividend' options on October 5, 2020 (both Pay-out and Re-investment). The new name warns beginners clearly that part of the payout may simply be your OWN invested capital being returned — not always fresh profit!",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 169 fn. 57"
+  },
+  {
+    "id": "nfo",
+    "term": "NFO",
+    "full_form": "New Fund Offer",
+    "meaning": "The very first subscription window when a brand-new mutual fund scheme launches — like an 'IPO for mutual funds', typically priced at ₹10 Face Value. Non-ELSS NFOs stay open 15 days and allot units within 5 business days of closing.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "pp. 169, 183"
+  },
+  {
+    "id": "sai",
+    "term": "SAI",
+    "full_form": "Statement of Additional Information",
+    "meaning": "One of the three free Scheme Related Documents (SRDs). SAI covers the big-picture legal and statutory facts about the mutual fund trust and AMC itself — not just one single scheme.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 184"
+  },
+  {
+    "id": "sid",
+    "term": "SID",
+    "full_form": "Scheme Information Document",
+    "meaning": "One of the three free Scheme Related Documents (SRDs). SID is the detailed manual for ONE specific scheme — explaining its strategy, equity/debt split, fees, exit load, Riskometer and rules.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 184"
+  },
+  {
+    "id": "kim",
+    "term": "KIM",
+    "full_form": "Key Information Memorandum",
+    "meaning": "The short, crisp 'must-know summary' version of the SID that comes attached right alongside every mutual fund application form, displaying key rules and the Riskometer on its front page.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 184"
+  },
+  {
+    "id": "srd",
+    "term": "SRD",
+    "full_form": "Scheme Related Documents",
+    "meaning": "The umbrella name for the three official free disclosures every mutual fund provides at AMCs and Investor Service Centres (ISCs): SAI (fund-house legal facts), SID (specific scheme details), and KIM (short summary).",
+    "category": "Mutual Funds",
+    "aliases": [
+      "SRDs"
+    ],
+    "page": "pp. 183–184"
+  },
+  {
+    "id": "opoa",
+    "term": "OPoA",
+    "full_form": "Official Point of Acceptance",
+    "meaning": "An authorised drop-off location (such as an AMC office or ISC) where your mutual fund form or transaction slip gets officially time-stamped — that timestamp determines which day's NAV you receive.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 183"
+  },
+  {
+    "id": "isc",
+    "term": "ISC",
+    "full_form": "Investor Service Centre",
+    "meaning": "A walk-in help office operated by the AMC or its R&T Agent where investors can submit applications, redeem units, update details and collect free SRD booklets.",
+    "category": "Mutual Funds",
+    "aliases": [
+      "ISCs"
+    ],
+    "page": "pp. 183–184"
+  },
+  {
+    "id": "soa",
+    "term": "SoA",
+    "full_form": "Statement of Account",
+    "meaning": "Your official mutual fund receipt issued by the R&T Agent after every transaction (quarterly for SIP/SWP/STP). Follow-up SoAs also show your unit balance, live NAV value, average TER charged, and gross commission paid to your distributor.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 186"
+  },
+  {
+    "id": "cas",
+    "term": "CAS",
+    "full_form": "Consolidated Account Statement",
+    "meaning": "One single combined account statement showing ALL your mutual fund holdings across different fund houses together. It arrives monthly for months with any transaction, or once every 6 months if a folio had no activity.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 186"
+  },
+  {
+    "id": "arn",
+    "term": "ARN",
+    "full_form": "AMFI Registration Number",
+    "meaning": "The official licence number given by AMFI to a certified mutual fund distributor. Even stock brokers must hold an ARN and distributor certification to transact MF units through the stock-exchange channel.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 185"
+  },
+  {
+    "id": "mfss",
+    "term": "MFSS",
+    "full_form": "Mutual Fund Service System",
+    "meaning": "NSE's electronic platform allowing registered investors to buy and sell mutual fund units right through the exchange just like company shares (after a one-time registration).",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 181"
+  },
+  {
+    "id": "star_mf",
+    "term": "StAR MF",
+    "full_form": "BSE StAR MF",
+    "meaning": "BSE's electronic platform enabling mutual fund purchases and redemptions directly through the exchange network after one-time registration.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 181"
+  },
+  {
+    "id": "mfu",
+    "term": "MFU",
+    "full_form": "Mutual Fund Utilities",
+    "meaning": "A shared transaction portal promoted collectively by the Indian mutual fund industry, letting investors transact across multiple fund houses online or offline in one place.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 181"
+  },
+  {
+    "id": "pan",
+    "term": "PAN",
+    "full_form": "Permanent Account Number",
+    "meaning": "Your mandatory income-tax identification number required before investing in mutual funds. The only exemption: individual lumpsum or SIP investments not exceeding ₹50,000 per year per mutual fund.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 182"
+  },
+  {
+    "id": "fatca",
+    "term": "FATCA",
+    "full_form": "Foreign Account Tax Compliance Act",
+    "meaning": "A tax-compliance law helping catch undeclared overseas accounts linked to the United States. Mutual funds must ask if you have non-India tax residency; if your status changes later, you must inform the fund within 30 days.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 182"
+  },
+  {
+    "id": "crs",
+    "term": "CRS",
+    "full_form": "Common Reporting Standards",
+    "meaning": "The global cousin of FATCA used by tax authorities worldwide. If you hold citizenship, birth or tax residency outside India, your total folio value and beneficiary details get reported — and status changes must be updated within 30 days.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 182"
+  },
+  {
+    "id": "elss",
+    "term": "ELSS",
+    "full_form": "Equity Linked Savings Scheme",
+    "meaning": "A tax-saving equity mutual fund (≥80% equity in Mar 2026 workbook) with a mandatory 3-year lock-in. Investors can claim up to ₹1.5 lakh/FY deduction under Section 80C — ONLY under the old income tax regime (Passive ELSS tracks top 250 mcap index under 'Other').",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "pp. 173, 181"
+  },
+  {
+    "id": "esg",
+    "term": "ESG",
+    "full_form": "Environmental, Social and Governance",
+    "meaning": "A sub-category under Thematic Equity funds (July 2023) investing in companies scored on green/environmental care, social responsibility and clean governance — using 1 of 6 SEBI strategies (Exclusion, Integration, Best-in-class & Positive Screening, Impact, Sustainable objectives, or Transition).",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 173 fn. 62"
+  },
+  {
+    "id": "macaulay_duration",
+    "term": "Macaulay Duration",
+    "full_form": "Macaulay Duration",
+    "meaning": "A debt fund's 'weighted-average waiting time' (in months or years) to receive all its bond interest and principal payments. The longer the duration, the more sharply the fund's NAV jumps up when rates fall — or drops when rates rise!",
+    "category": "Mutual Funds",
+    "aliases": [
+      "MD"
+    ],
+    "page": "pp. 175–176"
+  },
+  {
+    "id": "baf",
+    "term": "BAF",
+    "full_form": "Balanced Advantage Fund",
+    "meaning": "Also called a Dynamic Asset Allocation fund — an open-ended hybrid fund whose managers dynamically dial equity up or down vs debt depending on market conditions, with no rigid fixed band.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 177"
+  },
+  {
+    "id": "etcd",
+    "term": "ETCD",
+    "full_form": "Exchange-Traded Commodity Derivative",
+    "meaning": "Standardised commodity futures/options traded on exchanges. Under the March 2026 Master Circular, hybrid schemes (residual portion) and Life Cycle Funds are allowed to invest in ETCDs alongside InvITs and Gold/Silver ETFs.",
+    "category": "Mutual Funds",
+    "aliases": [
+      "ETCDs"
+    ],
+    "page": "p. 177"
+  },
+  {
+    "id": "etf",
+    "term": "ETF",
+    "full_form": "Exchange Traded Fund",
+    "meaning": "A passive fund (≥95% in index securities) that acts half like an index fund and half like a stock: it trades live on stock exchanges all day, so you need a broking + demat account and can use limit orders. Direct deals with the AMC are allowed only above ₹25 crore.",
+    "category": "Mutual Funds",
+    "aliases": [
+      "ETFs"
+    ],
+    "page": "pp. 178, 180–181, 219"
+  },
+  {
+    "id": "inav",
+    "term": "iNAV",
+    "full_form": "Indicative Net Asset Value",
+    "meaning": "A live, continuously updated estimate of an ETF's true per-unit NAV broadcast during market hours (May 23, 2022 circular). It helps you verify you aren't overpaying when buying an ETF on the stock exchange.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 181"
+  },
+  {
+    "id": "fof",
+    "term": "FoF",
+    "full_form": "Fund of Funds",
+    "meaning": "An open-ended scheme that invests at least 95% of its money into OTHER mutual fund schemes instead of buying individual stocks or bonds directly. If an FoF holds ETFs, it values them at the ETF's closing stock-exchange price.",
+    "category": "Mutual Funds",
+    "aliases": [
+      "FoFs"
+    ],
+    "page": "pp. 178–179, 181"
+  },
+  {
+    "id": "fmp",
+    "term": "FMP",
+    "full_form": "Fixed Maturity Plan",
+    "meaning": "A closed-end listed debt fund where the bonds inside mature around the exact same date as the scheme itself. If you hold to maturity, interest-rate swings matter far less — so the main risk to watch is credit (default) risk.",
+    "category": "Mutual Funds",
+    "aliases": [
+      "FMPs"
+    ],
+    "page": "p. 179"
+  },
+  {
+    "id": "idf",
+    "term": "IDF",
+    "full_form": "Infrastructure Debt Fund",
+    "meaning": "A specialised closed-end, listed fund (tenor ≥5 yrs) that puts 90% of its money into debt of infrastructure companies (power, roads, etc.). It publishes NAV quarterly and is built for huge tickets: min investment ₹1 crore and min unit Face Value ₹10 lakh.",
+    "category": "Mutual Funds",
+    "aliases": [
+      "IDFs"
+    ],
+    "page": "p. 179"
+  },
+  {
+    "id": "sip",
+    "term": "SIP",
+    "full_form": "Systematic Investment Plan",
+    "meaning": "Auto-investing a fixed rupee amount (say ₹5,000) every month/quarter into a mutual fund. Because your fixed ₹5,000 buys MORE units when markets dip and FEWER when markets peak, your average buying cost falls over time (rupee cost averaging).",
+    "category": "Mutual Funds",
+    "aliases": [
+      "SIPs"
+    ],
+    "page": "pp. 187–188"
+  },
+  {
+    "id": "swp",
+    "term": "SWP",
+    "full_form": "Systematic Withdrawal Plan",
+    "meaning": "The exact opposite of an SIP: automatically redeeming a fixed rupee sum (e.g., ₹5,000/mo ÷ ₹20 NAV = 250 units) regularly to create a steady income or book profits gradually. If remaining units run short, the entire balance pays out and the folio closes.",
+    "category": "Mutual Funds",
+    "aliases": [
+      "SWPs"
+    ],
+    "page": "p. 188"
+  },
+  {
+    "id": "stp",
+    "term": "STP",
+    "full_form": "Systematic Transfer Plan",
+    "meaning": "A combo of SWP + SIP inside the SAME fund house — automatically shifting a fixed sum each period (e.g., ₹10,000/mo from a safe liquid fund into an equity fund over 6 months) to phase money gradually into riskier assets.",
+    "category": "Mutual Funds",
+    "aliases": [
+      "STPs"
+    ],
+    "page": "pp. 188–189"
+  },
+  {
+    "id": "sif",
+    "term": "SIF",
+    "full_form": "Specialized Investment Fund",
+    "meaning": "A new sophisticated product line added under SEBI (MF) Regulations (effective December 16, 2024). Positioned above everyday retail mutual funds, SIFs require a minimum investment of ₹10 lakh across all investment strategies.",
+    "category": "Mutual Funds",
+    "aliases": [
+      "SIFs"
+    ],
+    "page": "p. 193 fn. 74"
+  },
+  {
+    "id": "rmf",
+    "term": "RMF",
+    "full_form": "Risk Management Framework",
+    "meaning": "A mandatory SEBI framework requiring mutual funds to clearly assign top-management roles to identify, measure, manage and report key investment and operational risks.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 192"
+  },
+  {
+    "id": "riskometer",
+    "term": "Riskometer",
+    "full_form": "SEBI Riskometer",
+    "meaning": "A simple semicircular 6-level risk gauge (Low, Low to Moderate, Moderate, Moderately High, High, Very High) shown on the front pages of NFO Application Forms, SID, KIM and ads — letting any beginner spot a fund's riskiness in one glance.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 184"
+  },
+  {
+    "id": "tracking_error",
+    "term": "Tracking Error",
+    "full_form": "Tracking Error",
+    "meaning": "How slightly off a passive index fund's or ETF's return is compared to the exact benchmark index it is copying (caused by small fees, cash drag, rebalancing). Smaller tracking error — ideally close to zero — means a cleaner copy.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 180"
+  },
+  {
+    "id": "pass_through",
+    "term": "Pass-through",
+    "full_form": "Pass-Through Entity",
+    "meaning": "A special income-tax rule so mutual fund investors are NOT taxed twice (once inside the fund, and again personally). SEBI-registered MF income is completely tax-exempt at fund level — taxes apply only in the hands of the investor.",
+    "category": "Mutual Funds",
+    "aliases": [],
+    "page": "p. 167"
+  },
+  {
+    "id": "otc",
+    "term": "OTC",
+    "full_form": "Over-the-Counter",
+    "meaning": "Private, custom-made contracts negotiated directly between two parties off any stock exchange (like Forwards and Interest Rate Swaps). Because there is NO Clearing Corporation referee in between, OTC deals carry counterparty (default) risk.",
+    "category": "Derivatives",
+    "aliases": [],
+    "page": "pp. 198, 222"
+  },
+  {
+    "id": "ce",
+    "term": "CE",
+    "full_form": "Call European Option",
+    "meaning": "A contract giving the buyer the RIGHT — never an obligation — to BUY a stock or index at a fixed strike price strictly on expiry day (India trades European options ONLY). Call buyers pay a small upfront premium hoping prices soar UP.",
+    "category": "Derivatives",
+    "aliases": [],
+    "page": "pp. 200, 207"
+  },
+  {
+    "id": "pe_option",
+    "term": "PE (Option)",
+    "full_form": "Put European Option",
+    "meaning": "A contract giving the buyer the RIGHT — never an obligation — to SELL a stock or index at a fixed strike price strictly on expiry day. Put buyers pay an upfront premium hoping prices DROP (or to insure a portfolio against crashes).",
+    "category": "Derivatives",
+    "aliases": [],
+    "page": "pp. 200, 207"
+  },
+  {
+    "id": "itm",
+    "term": "ITM",
+    "full_form": "In-the-Money",
+    "meaning": "An option that currently makes a profit if exercised! A Call is ITM when market price is ABOVE strike (e.g., 10,200 vs 10,000 strike). A Put is ITM when market price is BELOW strike (e.g., 9,800 vs 10,000 strike).",
+    "category": "Derivatives",
+    "aliases": [],
+    "page": "p. 201"
+  },
+  {
+    "id": "otm",
+    "term": "OTM",
+    "full_form": "Out-of-the-Money",
+    "meaning": "An option that is currently worthless to exercise (e.g., holding a right to buy at 10,000 when the market sells it for 9,800!). The buyer simply walks away unexercised and loses only the upfront premium paid.",
+    "category": "Derivatives",
+    "aliases": [],
+    "page": "p. 201"
+  },
+  {
+    "id": "atm",
+    "term": "ATM",
+    "full_form": "At-the-Money",
+    "meaning": "An option whose strike price sits right equal to the current market price (Spot = Strike). If prices finish flat at expiry, both Call and Put buyers let the option expire and lose the premium paid.",
+    "category": "Derivatives",
+    "aliases": [],
+    "page": "p. 213"
+  },
+  {
+    "id": "irs",
+    "term": "IRS",
+    "full_form": "Interest Rate Swap",
+    "meaning": "An OTC agreement letting a borrower swap a shaky floating loan rate (like T-bill + spread) for a steady fixed rate every quarter. Crucial point: the loan principal is purely 'notional' — ONLY the interest payments are exchanged!",
+    "category": "Derivatives",
+    "aliases": [],
+    "page": "pp. 197, 201–202"
+  },
+  {
+    "id": "irf",
+    "term": "IRF",
+    "full_form": "Interest Rate Futures",
+    "meaning": "Standardised, exchange-traded, cash-settled futures contracts tied to interest-rate benchmarks like G-secs, T-bills or MIBOR — helping banks and investors protect against interest-rate jumps.",
+    "category": "Derivatives",
+    "aliases": [],
+    "page": "pp. 61, 202"
+  },
+  {
+    "id": "iro",
+    "term": "IRO",
+    "full_form": "Interest Rate Options",
+    "meaning": "Standardised, exchange-traded, cash-settled options contracts written on Government Securities (G-secs), giving flexible protection against bond-yield moves.",
+    "category": "Derivatives",
+    "aliases": [],
+    "page": "pp. 61, 202"
+  },
+  {
+    "id": "dsp",
+    "term": "DSP",
+    "full_form": "Daily Settlement Price",
+    "meaning": "The official end-of-day price used to settle daily futures Mark-to-Market (MTM) profits and losses on T+1. Importantly, DSP is the volume-weighted average price of the LAST 30 MINUTES of trading — NOT simply the single last traded price!",
+    "category": "Derivatives",
+    "aliases": [],
+    "page": "p. 206"
+  },
+  {
+    "id": "oi",
+    "term": "OI",
+    "full_form": "Open Interest",
+    "meaning": "The total count of derivative contracts that are STILL open and unsettled in the market (counted one-sided: 1 buyer + 1 seller = 1 contract of OI). It is NOT the same as daily volume — if A sells to B and later squares off buying from C, market OI stays unchanged at 1!",
+    "category": "Derivatives",
+    "aliases": [],
+    "page": "pp. 211, 222"
+  },
+  {
+    "id": "pcr",
+    "term": "PCR",
+    "full_form": "Put-Call Ratio",
+    "meaning": "Calculated as (Outstanding Put OI ÷ Outstanding Call OI). A PCR below 1 means more Call contracts are open than Puts; above 1 means more Puts than Calls — a quick market-mood indicator traders interpret in different ways.",
+    "category": "Derivatives",
+    "aliases": [],
+    "page": "p. 212"
+  },
+  {
+    "id": "basis",
+    "term": "Basis",
+    "full_form": "Basis (Futures Market)",
+    "meaning": "Simply (Today's Spot/Cash Price minus Futures Price). Hedging works smoothly as long as changes in this gap (basis volatility) stay smaller than wild swings in the underlying asset price itself.",
+    "category": "Derivatives",
+    "aliases": [],
+    "page": "p. 215"
+  },
+  {
+    "id": "basis_point",
+    "term": "Basis Point",
+    "full_form": "Basis Point (bp)",
+    "meaning": "A super-tiny interest-rate unit equal to one hundredth of 1% (0.01%) — so 100 bps = 1%. Bond dealers love it because huge sums move on tiny shifts: if a T-bill yield jumps from 5.25% to 5.33%, it rose 8 basis points!",
+    "category": "Derivatives",
+    "aliases": [
+      "bp",
+      "bps"
+    ],
+    "page": "p. 215"
+  },
+  {
+    "id": "zero_sum_game",
+    "term": "Zero-Sum Game",
+    "full_form": "Zero-Sum Game",
+    "meaning": "In derivatives, no new company or physical gold is created — every ₹1 gained by the buyer (long) comes strictly out of the pocket of the seller (short). Adding everyone's gains and losses together always equals exactly ₹0.",
+    "category": "Derivatives",
+    "aliases": [],
+    "page": "pp. 197–198"
+  },
+  {
+    "id": "tick_size",
+    "term": "Tick Size",
+    "full_form": "Tick Size (Price Step)",
+    "meaning": "The smallest allowed jump between two consecutive trade prices. In Indian equity F&O the tick size is ₹0.05 (5 paise) — so after 5610.50, the next trade can be 5610.55 or 5610.45, never 5610.52.",
+    "category": "Derivatives",
+    "aliases": [],
+    "page": "p. 204"
+  },
+  {
+    "id": "liquidity",
+    "term": "Liquidity",
+    "full_form": "Liquidity",
+    "meaning": "How quickly and cheaply you can turn an investment into cash without slashing its price. Blue-chip stocks and liquid MFs are easy to sell in seconds; an unlisted bond or building can take months.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "pp. 27, 111"
+  },
+  {
+    "id": "price_discovery",
+    "term": "Price Discovery",
+    "full_form": "Price Discovery",
+    "meaning": "The natural tug-of-war of thousands of buyers and sellers bidding based on news, profits and risks — until the market settles on a fair live price reflecting everything currently known.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "pp. 28, 111, 223"
+  },
+  {
+    "id": "counterparty_risk",
+    "term": "Counterparty Risk",
+    "full_form": "Counterparty Risk",
+    "meaning": "The danger that the person or firm on the other side of your trade breaks their promise and fails to pay cash or deliver shares/gold on settlement day. Clearing Corporations eliminate this risk on exchanges; OTC forwards still carry it.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "pp. 199, 218"
+  },
+  {
+    "id": "ytm",
+    "term": "YTM",
+    "full_form": "Yield to Maturity",
+    "meaning": "Your true total annualised return percentage on a bond IF you buy it today, hold strictly until its final maturity day, and reinvest every coupon along the way at the same rate.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 73"
+  },
+  {
+    "id": "current_yield",
+    "term": "Current Yield",
+    "full_form": "Current Yield",
+    "meaning": "A quick shortcut return showing just yearly coupon cash relative to today's bond price: (Annual Coupon ÷ Market Price) × 100. For example, ₹12 coupon on a ₹109.50 bond yields ~10.95% (workbook truncation). It ignores gains/losses at maturity.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 73"
+  },
+  {
+    "id": "reinvestment_risk",
+    "term": "Reinvestment Risk",
+    "full_form": "Reinvestment Risk",
+    "meaning": "The risk that whenever your bond pays out regular interest cash, market interest rates have fallen — forcing you to reinvest those cheques at a lower return than before (cumulative bonds reduce this).",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 53"
+  },
+  {
+    "id": "callable_bond",
+    "term": "Callable Bond",
+    "full_form": "Callable Bond",
+    "meaning": "A bond with an 'early-exit' button held by the ISSUER. When market interest rates drop, the company can redeem your high-interest bond early and borrow cheaper instead — leaving you to reinvest at lower rates.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 46"
+  },
+  {
+    "id": "puttable_bond",
+    "term": "Puttable Bond",
+    "full_form": "Puttable Bond",
+    "meaning": "A bond with an 'early-exit' button held by YOU (the investor). If market interest rates jump sharply, you can force the issuer to buy the bond back early so you can shift cash into newer higher-paying bonds.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 47"
+  },
+  {
+    "id": "intrinsic_value",
+    "term": "Intrinsic Value",
+    "full_form": "Intrinsic Value",
+    "meaning": "What a stock is genuinely worth based on the company's real cash flows, assets and earnings — behind the daily emotional noise of market prices. If Intrinsic Value > Market Price, the stock is undervalued (a bargain!).",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 65"
+  },
+  {
+    "id": "beta",
+    "term": "Beta",
+    "full_form": "Beta",
+    "meaning": "A stock's 'swing meter' compared to the overall market index. Low beta means the stock tends to move calmer than the index (lower risk); high beta means bigger ups and downs (higher risk).",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 215"
+  },
+  {
+    "id": "float",
+    "term": "Float",
+    "full_form": "Float vs Floating Stock",
+    "meaning": "Easy pair to confuse: 'Float' means ALL issued and outstanding shares of a company, whereas 'Floating Stock' means only the smaller slice that regularly trades day-to-day on the market (not locked up by promoters).",
+    "category": "Core Concept",
+    "aliases": [
+      "Floating Stock"
+    ],
+    "page": "p. 220"
+  },
+  {
+    "id": "churning",
+    "term": "Churning",
+    "full_form": "Churning",
+    "meaning": "An unethical practice where a broker buys and sells excessively inside a client's account with little real benefit — purely to rack up extra brokerage commissions. (It also describes heavy trading with flat price movement.)",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 217"
+  },
+  {
+    "id": "circular_trading",
+    "term": "Circular Trading",
+    "full_form": "Circular Trading",
+    "meaning": "A fraudulent trick where traders enter matching buy and sell orders at the same price/quantity among themselves so shares keep changing hands with NO genuine new owner — faking busy volume to push prices up or down.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 218"
+  },
+  {
+    "id": "bulk_deal",
+    "term": "Bulk Deal",
+    "full_form": "Bulk Deal",
+    "meaning": "A big trade during the normal trading session where total shares bought or sold exceed 0.50% of a company's total listed equity shares. The broker must report it immediately and the exchange publishes it end-of-day.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "pp. 131, 217"
+  },
+  {
+    "id": "block_deal",
+    "term": "Block Deal",
+    "full_form": "Block Deal",
+    "meaning": "A giant single delivery trade worth at least ₹25 crore (raised Oct 8, 2025) executed inside two quiet 15-minute windows (8:45–9:00 AM or 2:05–2:20 PM) within a ±3% band — keeping huge institutional hand-offs from shocking normal prices.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "pp. 131–132, 216"
+  },
+  {
+    "id": "pari_passu",
+    "term": "Pari Passu",
+    "full_form": "Pari Passu",
+    "meaning": "A Latin phrase meaning 'on equal footing'. When a company issues new shares or bonds pari passu, the new buyers automatically enjoy the exact same rights and priority as existing holders of that class.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "pp. 104, 222"
+  },
+  {
+    "id": "record_date",
+    "term": "Record Date",
+    "full_form": "Record Date / Book Closure",
+    "meaning": "The official cut-off 'snapshot date' a company uses to freeze its shareholder register and decide exactly whose name gets the upcoming dividend, bonus shares, rights shares or voting invite.",
+    "category": "Core Concept",
+    "aliases": [
+      "Book Closure"
+    ],
+    "page": "pp. 144, 216, 223"
+  },
+  {
+    "id": "stock_split",
+    "term": "Stock Split",
+    "full_form": "Stock Split",
+    "meaning": "Chopping each existing share into multiple smaller Face Value shares so the price per share looks more affordable (e.g., splitting ₹10 FV into ₹2 FV turns 1 share at ₹500 into 5 shares at ₹100). Your total wealth doesn't change at all — just like cutting one ₹500 pizza into 5 slices!",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "pp. 144, 223"
+  },
+  {
+    "id": "short_sale",
+    "term": "Short Sale",
+    "full_form": "Short Selling",
+    "meaning": "Selling shares you do NOT own yet, hoping to buy them back cheaper after prices fall. In India, retail/cash intraday shorting is permitted for intraday trades (must close before 3:30 PM); keeping a cash short overnight requires borrowing shares through SLBM.",
+    "category": "Core Concept",
+    "aliases": [
+      "Short Position"
+    ],
+    "page": "pp. 145–147, 223"
+  },
+  {
+    "id": "hedging",
+    "term": "Hedging",
+    "full_form": "Hedging",
+    "meaning": "Using a derivative specifically to protect an investment or business risk you ALREADY hold — like buying insurance. For example, a farmer locks a wheat selling price today so a sudden harvest price crash can't ruin them.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 210"
+  },
+  {
+    "id": "speculation",
+    "term": "Speculation",
+    "full_form": "Speculation",
+    "meaning": "Entering a derivative contract with NO underlying cash holding — purely betting that prices will rise or fall using only margin cash. Potential gains look tempting, but leverage makes losses painfully sharp (SEBI study: 9/10 retail F&O traders lost net!).",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 210"
+  },
+  {
+    "id": "arbitrage",
+    "term": "Arbitrage",
+    "full_form": "Arbitrage",
+    "meaning": "Spotting the exact same asset priced differently in two markets — simultaneously buying in the cheaper market and selling in the costlier one to lock a near-riskless profit (minus transport, storage, insurance & interest costs). Arbitrage itself pushes both prices back together (Law of One Price).",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "pp. 177, 198, 211"
+  },
+  {
+    "id": "glide_path",
+    "term": "Glide Path",
+    "full_form": "Glide Path Strategy",
+    "meaning": "Used by Life Cycle Funds (5–30 yr target maturity): just like an airplane gently lowering altitude as it approaches the runway, the fund holds a growth-oriented multi-asset mix early on and gradually shifts more conservative as the maturity date nears.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 177"
+  },
+  {
+    "id": "rupee_cost_averaging",
+    "term": "Rupee Cost Averaging",
+    "full_form": "Rupee Cost Averaging",
+    "meaning": "The quiet superpower of an SIP: when you invest the exact same rupee amount every month, falling prices automatically buy you MORE units and rising prices buy fewer — bringing your average cost per unit down without guessing market bottoms.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 188"
+  },
+  {
+    "id": "regulatory_sandbox",
+    "term": "Regulatory Sandbox",
+    "full_form": "Regulatory Sandbox",
+    "meaning": "A supervised 'safe test track' (June 5, 2020; term coined by UK FCA in 2015) letting SEBI-registered firms live-test new ideas with a limited number of real customers and time. Crucial rule: ZERO exemption from investor protection, KYC or AML laws!",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "pp. 32–33, 223"
+  },
+  {
+    "id": "innovation_sandbox",
+    "term": "Innovation Sandbox",
+    "full_form": "Innovation Sandbox",
+    "meaning": "An offline, isolated practice playground (February 2, 2021) for FinTech start-ups and individuals NOT yet registered with SEBI — letting them experiment with historical market data without touching live customer money.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 32"
+  },
+  {
+    "id": "masala_bond",
+    "term": "Masala Bond",
+    "full_form": "Masala Bond",
+    "meaning": "An Indian-rupee (INR) bond issued by an Indian company to foreign investors overseas (first issued by IFC, listed on London SE). Because repayment is fixed in rupees rather than dollars, the FOREIGN investor bears the exchange-rate risk — not the Indian borrower.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 51"
+  },
+  {
+    "id": "asset_allocation",
+    "term": "Asset Allocation",
+    "full_form": "Asset Allocation",
+    "meaning": "Deciding how to slice your total savings across different asset classes (equity for growth, debt for steady income, gold/commodities for inflation hedge, real estate) to match your goals, horizon and comfort with risk.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "pp. 35, 62, 214"
+  },
+  {
+    "id": "diversification",
+    "term": "Diversification",
+    "full_form": "Diversification",
+    "meaning": "The golden 'don't put all your eggs in one basket' rule — spreading money both across asset classes AND across different sectors/companies inside each class so one bad stock or sector doesn't wreck your whole portfolio.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "pp. 63, 167"
+  },
+  {
+    "id": "residual_claim",
+    "term": "Residual Claim",
+    "full_form": "Residual Claim",
+    "meaning": "Equity shareholders get paid strictly LAST — after government dues, lenders, employees and preference shareholders. That makes shares riskier in bad times, yet gives owners unlimited upside to keep every surplus rupee left over in good times!",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "pp. 36, 39–42"
+  },
+  {
+    "id": "netting",
+    "term": "Netting",
+    "full_form": "Netting of Obligations",
+    "meaning": "Instead of moving full gross shares and cash back and forth for every single trade, the Clearing Corporation cancels opposite buys and sells per member per security — so buying 100 XYZ and selling 50 XYZ means only the net 50 shares actually move.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "pp. 139–140"
+  },
+  {
+    "id": "auction",
+    "term": "Auction",
+    "full_form": "Auction (Short Delivery)",
+    "meaning": "When a seller fails to deliver sold shares on T+1 pay-in ('short delivery'), the Clearing Corporation buys those missing shares directly from the open market in a special auction and charges the defaulting member the price plus any extra cost.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "pp. 143, 214"
+  },
+  {
+    "id": "odd_lot",
+    "term": "Odd Lot",
+    "full_form": "Odd Lot",
+    "meaning": "Any share quantity smaller than the standard trading unit/lot size on a stock exchange.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 222"
+  },
+  {
+    "id": "proxy",
+    "term": "Proxy",
+    "full_form": "Proxy",
+    "meaning": "A trusted person you legally authorise to attend a company's general meeting and cast your shareholder vote on your behalf when you cannot be there yourself.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 223"
+  },
+  {
+    "id": "market_maker",
+    "term": "Market Maker",
+    "full_form": "Market Maker",
+    "meaning": "A member firm officially obligated to continuously quote both a buy price and a sell price for selected securities — ensuring buyers and sellers can always trade easily even in quieter stocks or ETFs.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 221"
+  },
+  {
+    "id": "firm_allotment",
+    "term": "Firm Allotment",
+    "full_form": "Firm Allotment",
+    "meaning": "Shares reserved on a guaranteed ('firm') basis during a public issue for specific categories such as Indian and multilateral development financial institutions, mutual funds, foreign portfolio investors, NRIs, overseas corporate bodies and permanent/regular employees of the issuer.",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "p. 220"
+  },
+  {
+    "id": "margin",
+    "term": "Margin",
+    "full_form": "Margin",
+    "meaning": "A good-faith partial deposit or collateral traders put down upfront to guarantee they can cover losses and finish settling their trades — especially vital in leveraged derivatives where a ₹100 margin can control ₹1,000 of shares (10× leverage!).",
+    "category": "Core Concept",
+    "aliases": [],
+    "page": "pp. 60, 209, 221"
+  },
+  {
+    "id": "ex_dividend",
+    "term": "Ex-Dividend",
+    "full_form": "Ex-Dividend / Ex-Right Date",
+    "meaning": "The cut-off trading day on or after which anyone buying the stock does NOT get the already-declared dividend or rights offer (marked 'XR' for ex-right). To receive it, you must buy BEFORE this date.",
+    "category": "Core Concept",
+    "aliases": [
+      "Ex-Right",
+      "XR"
+    ],
+    "page": "pp. 144, 220"
+  }
+]

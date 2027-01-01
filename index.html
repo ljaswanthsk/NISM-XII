@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NISM Series XII — Interactive Visual Revision Guide</title>
+  <meta name="description" content="Offline-ready, GitHub Pages interactive revision guide for NISM Series XII (March 2026 workbook) with scrollable beginner hover tooltips and 500 unique MCQs." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="tooltips-on">
+  <div class="app-shell">
+    <!-- Left Sidebar (collapsible on desktop, drawer on mobile) -->
+    <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+      <div class="sidebar-brand">
+        <div class="brand-mark">XII</div>
+        <div class="brand-text">
+          <strong>NISM Series XII</strong>
+          <span>Visual Guide · Mar 2026</span>
+        </div>
+        <button class="sidebar-collapse-btn" id="sbCollapseBtn" type="button" title="Collapse sidebar" aria-label="Collapse sidebar">
+          <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/><polyline points="15 9 12 12 15 15"/></svg>
+        </button>
+        <button class="sidebar-close-btn" id="sbCloseBtn" type="button" title="Close menu" aria-label="Close navigation menu">×</button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-group-label">Overview</div>
+        <button class="nav-item active" data-route="home">
+          <span class="nav-dot" style="background:#0284c7"></span>
+          Home &amp; Tooltip Demo
+        </button>
+
+        <div class="nav-group-label">Chapters (Tooltipped Text)</div>
+        <button class="nav-item" data-route="ch1">
+          <span class="nav-dot" style="background:#1e3a5f"></span>
+          Ch 1 · Markets &amp; Perf.
+          <span class="nav-badge">10%</span>
+        </button>
+        <button class="nav-item" data-route="ch2">
+          <span class="nav-dot" style="background:#0f766e"></span>
+          Ch 2 · Securities &amp; Inv.
+          <span class="nav-badge">20%</span>
+        </button>
+        <button class="nav-item" data-route="ch3">
+          <span class="nav-dot" style="background:#6d28d9"></span>
+          Ch 3 · Primary Markets
+          <span class="nav-badge">20%</span>
+        </button>
+        <button class="nav-item" data-route="ch4">
+          <span class="nav-dot" style="background:#b45309"></span>
+          Ch 4 · Secondary Markets
+          <span class="nav-badge">20%</span>
+        </button>
+        <button class="nav-item" data-route="ch5">
+          <span class="nav-dot" style="background:#15803d"></span>
+          Ch 5 · Mutual Funds
+          <span class="nav-badge">20%</span>
+        </button>
+        <button class="nav-item" data-route="ch6">
+          <span class="nav-dot" style="background:#9f1239"></span>
+          Ch 6 · Derivatives
+          <span class="nav-badge">10%</span>
+        </button>
+
+        <div class="nav-group-label">Reference &amp; Practice</div>
+        <button class="nav-item" data-route="reference">
+          <span class="nav-dot" style="background:#334155"></span>
+          Reference Hub &amp; Top 25
+        </button>
+        <button class="nav-item" data-route="quiz">
+          <span class="nav-dot" style="background:#0d9488"></span>
+          Practice Quiz Bank
+          <span class="nav-badge">500</span>
+        </button>
+        <button class="nav-item" data-route="mock">
+          <span class="nav-dot" style="background:#be123c"></span>
+          Full Mock Test
+          <span class="nav-badge">100</span>
+        </button>
+        <button class="nav-item" data-route="progress">
+          <span class="nav-dot" style="background:#7c3aed"></span>
+          Progress Dashboard
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <strong>Strict Source:</strong> NISM-Series-XII Workbook (Mar 2026), pp. 14–224.<br />
+        Zero outside facts · Works 100% offline.
+      </div>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <button class="icon-btn" id="menuBtn" type="button" title="Toggle sidebar" aria-label="Toggle sidebar">
+          <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+        </button>
+        <div class="topbar-crumb" id="topbarCrumb">Home · Overview &amp; Tooltip Playground</div>
+
+        <div class="search-wrap">
+          <span class="search-icon">
+            <svg class="ico" style="width:14px;height:14px" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </span>
+          <input
+            type="search"
+            id="globalSearch"
+            class="search-input"
+            placeholder="Search 277 terms &amp; acronyms..."
+            aria-label="Search terms and acronyms"
+            autocomplete="off"
+          />
+          <span class="search-kbd">/</span>
+          <div class="search-results" id="searchResults" role="listbox"></div>
+        </div>
+
+        <button class="pill-btn on" id="ttToggleBtn" type="button"></button>
+        <button class="icon-btn" id="themeBtn" type="button" title="Switch to Dark Mode" aria-label="Toggle theme"></button>
+        <div class="read-progress" id="readProgress"></div>
+      </header>
+
+      <main class="content" id="view"></main>
+    </div>
+  </div>
+
+  <script src="js/data_bundle.js"></script>
+  <script src="js/mcqs_bundle.js"></script>
+  <script src="js/tooltip.js"></script>
+  <script src="js/ch1.js"></script>
+  <script src="js/ch2.js"></script>
+  <script src="js/ch3.js"></script>
+  <script src="js/ch4.js"></script>
+  <script src="js/ch5.js"></script>
+  <script src="js/ch6.js"></script>
+  <script src="js/reference.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
